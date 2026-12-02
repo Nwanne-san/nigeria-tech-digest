@@ -2,85 +2,85 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "Early campaign activities for the 2027 elections are marked by reported political violence, internal party disputes, and strategic maneuvering, highlighting persistent challenges to electoral fairness and democratic processes. The push for state police could also become a significant political factor.",
-    "last_updated": "2026-11-05"
+    "summary": "Preparations for the 2027 elections face intense administrative pressure following a flawed nationwide INEC mock election and the purging of 2.4 million invalid voter records, while political actors ramp up policy manifestos and strategic alignments.",
+    "last_updated": "2026-12-02"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Insecurity persists with ongoing political violence, localized criminal activities, and farmer-herder clashes, though coordinated efforts against illegal refining and maritime crime offer glimmers of hope amidst calls for integrated responses and the push for state police.",
-    "last_updated": "2026-11-05"
+    "summary": "Insecurity remains severe with coordinated village massacres in Niger State, fresh Plateau attacks, and ongoing military-community flashpoints in the Southeast, amplifying public debate over localized security and decentralized police structures.",
+    "last_updated": "2026-12-02"
   },
   {
     "name": "National Progress & Economy (Nigeria)",
+    "summary": "Economic reforms face a dual-track reality as the administration defends structural stabilization and cracks down on illegal tax roadblocks, while sub-national energy and healthcare initiatives like Enugu's coal-fired power plant seek to spur local development.",
     "status": "escalating",
-    "summary": "Conflicting narratives surround Nigeria's economic recovery, with government relief efforts and fintech innovations contrasted against rising business costs, energy infrastructure deficits, and a growing external debt burden, though export growth and revenue milestones offer positive signs.",
-    "last_updated": "2026-11-05"
+    "last_updated": "2026-12-02"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "The rapid advancement of AI necessitates urgent policy frameworks, with intensifying debates around AI's influence on elections, education, and the need for robust guardrails, particularly in light of impending US regulatory actions and the development of advanced AI models.",
-    "last_updated": "2026-11-05"
+    "summary": "The rapid proliferation of agentic workflows accelerates the demand for robust regulatory frameworks and verifiable guardrails, as hyperscalers introduce automated reasoning and security tools to govern autonomous AI actions.",
+    "last_updated": "2026-12-02"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "AI accelerates cyber threats and introduces new attack vectors with agentic systems, prompting cloud providers to develop machine-speed defense mechanisms and verifiable AI solutions, while AI models are also being developed for offensive cybersecurity capabilities.",
-    "last_updated": "2026-11-05"
+    "summary": "Frontier AI capabilities continue to blur the lines between theoretical vulnerabilities and real-world cyber defense, highlighted by intense industry scrutiny over post-quantum cryptography research and automated threat detection.",
+    "last_updated": "2026-12-02"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Foundational AI models drive intense competition and enterprise adoption, with tech giants acquiring AI coding startups, developing agentic systems, and investing heavily in specialized AI infrastructure, leading to rapid innovation in both closed and open-source models.",
-    "last_updated": "2026-11-05"
+    "summary": "Hyperscalers and tech conglomerates are aggressively vertically integrating developer tooling, massive open-weights models like Ergo, and analytics databases like DuckDB to capture the burgeoning agentic enterprise market.",
+    "last_updated": "2026-12-02"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "A CBN study links budget deficits to naira depreciation and interest rate pressure, highlighting fiscal dominance and the need for coordination between monetary and fiscal policies amidst rising external debt concerns and FX volatility.",
-    "last_updated": "2026-11-05"
+    "summary": "Fiscal and monetary policy execution remains tied to macroeconomic stabilization efforts, ongoing FX volatility management, and the coordination of sub-national revenue boards to reduce business operating costs.",
+    "last_updated": "2026-12-02"
   },
   {
     "name": "Public Health Crises in Nigeria",
     "status": "developing",
-    "summary": "Nigeria remains a priority for global initiatives tackling child malnutrition and maternal deaths, with AI-powered healthtech startups receiving significant funding for localized interventions.",
-    "last_updated": "2026-11-04"
+    "summary": "Efforts to combat child malnutrition, maternal mortality, and SGBV continue through expanded specialized centers and civil society advocacy, though funding precarity and international donor cuts pose continuous challenges.",
+    "last_updated": "2026-12-02"
   },
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "developing",
-    "summary": "Government initiatives and private sector investments are focusing on digital infrastructure, AI development, and vocational training to build a skilled workforce for the future economy, though infrastructure gaps remain a challenge.",
-    "last_updated": "2026-11-05"
+    "summary": "Public and private stakeholders continue to prioritize digital infrastructure, vocational training, and software engineering development to build a competitive workforce for the future digital economy.",
+    "last_updated": "2026-12-02"
   },
   {
     "name": "African AI Sovereignty and Local Control",
     "status": "developing",
-    "summary": "Efforts towards AI sovereignty are bolstered by localized AI applications in sectors like healthtech and a push for domestic data infrastructure, though challenges remain in integrating digital advancements with physical infrastructure and capturing value.",
+    "summary": "Initiatives toward AI sovereignty are driven by localized healthtech applications, agricultural tech, and domestic data infrastructure investments across the continent.",
     "last_updated": "2026-11-05"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "developing",
-    "summary": "Fintech innovation continues with AI-driven automation and shifts towards deeper financial infrastructure, but the sector faces ongoing challenges related to cybersecurity, regulatory oversight, and FX volatility.",
-    "last_updated": "2026-11-05"
+    "summary": "Rapid digital payment adoption is increasingly met with industry-wide calls for collaborative defense mechanisms, enhanced API security, and fraud-detection frameworks to combat sophisticated cybercrime.",
+    "last_updated": "2026-12-02"
   },
   {
     "name": "Global South Push for UN Security Council Reform",
     "status": "developing",
-    "summary": "Advocacy for UN Security Council reform by Global South nations continues, facing persistent challenges in negotiations.",
+    "summary": "Advocacy for UN Security Council reform by Global South nations continues, facing persistent diplomatic hurdles and negotiation complexities.",
     "last_updated": "2026-10-17"
   },
   {
     "name": "Mental Health Policy and Public Health",
     "status": "developing",
-    "summary": "Legislative efforts and awareness programs continue to focus on mental health support within broader public health initiatives.",
+    "summary": "Legislative implementation and public awareness campaigns continue to integrate mental health support within broader national public health frameworks.",
     "last_updated": "2026-10-23"
   },
   {
     "name": "Autonomous Weapons and Global Security",
     "status": "developing",
-    "summary": "International discussions and calls for binding rules on autonomous weapons continue amidst ongoing global security concerns.",
+    "summary": "International diplomatic discussions regarding binding rules and ethical constraints on autonomous weapon systems remain active amid ongoing global security tensions.",
     "last_updated": "2026-10-23"
   }
 ]
