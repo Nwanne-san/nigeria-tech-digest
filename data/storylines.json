@@ -2,38 +2,38 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "INEC has purged over 3 million invalid voter records ahead of the 2027 elections while facing administrative friction and late Senate screenings of electoral commissioners.",
-    "last_updated": "2026-12-02"
+    "summary": "INEC has purged over 3 million invalid voter records and warned against AI-driven misinformation ahead of the 2027 polls, while facing administrative friction, opposition warnings over BDC cash limits aiding vote buying, and contentious judicial disputes.",
+    "last_updated": "2026-12-03"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Insecurity remains severe with over 700 killed in Taraba State over three months, compounding regional instability and agricultural displacement alongside localized military-police coordination.",
-    "last_updated": "2026-12-02"
+    "summary": "Insecurity remains severe with over 700 killed in Taraba State over three months, compounding regional instability, campaign convoy transit hazards, and ongoing military-police coordination.",
+    "last_updated": "2026-12-03"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
     "summary": "The rapid expansion of autonomous agentic workflows and local on-prem enterprise deployments accelerates demand for robust regulatory frameworks, verifiable hardware-level security, and agent-optimized web standards.",
-    "last_updated": "2026-12-02"
+    "last_updated": "2026-12-03"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "Expanding default background agent access to corporate plugins and credential vaults heightens industry-wide concerns over indirect prompt injection and enterprise security vulnerabilities.",
-    "last_updated": "2026-12-02"
+    "summary": "US warnings that AI accelerates encryption-breaking threats have forced cloud infrastructure giants like Cloudflare to accelerate post-quantum migration timelines, while enterprise software security tools scale rapidly.",
+    "last_updated": "2026-12-03"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Hyperscalers like AWS and Google are capturing enterprise and sovereign defense markets through air-gapped on-premises frontier models and NATO-accredited secure cloud boundaries, while middleware startups secure massive funding for the agentic web.",
-    "last_updated": "2026-12-02"
+    "summary": "Hyperscalers like AWS are releasing open-weights coding models like Ergo to compete with closed APIs, while database architectures strain under heavy agentic query volumes and high token consumption overhead.",
+    "last_updated": "2026-12-03"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "The Nigerian Senate has issued a strict 60-day ultimatum to the CBN and commercial banks to audit unauthorized banking charges, increasing legislative pressure on monetary oversight and consumer fee transparency.",
-    "last_updated": "2026-12-02"
+    "summary": "The CBN faces intense scrutiny over new BDC remittance aggregator rules and dollar cash limits amid political accusations of enabling vote buying, compounding legislative pressure from senate bank charge audits.",
+    "last_updated": "2026-12-03"
   },
   {
     "name": "Public Health Crises in Nigeria",
@@ -44,19 +44,19 @@
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "developing",
-    "summary": "Public and private stakeholders continue to champion digital infrastructure expansion, fiber investments, and technical vocational training to build a competitive digital workforce.",
-    "last_updated": "2026-12-02"
+    "summary": "Public and private stakeholders continue to champion digital infrastructure expansion, fiber investments, and technical vocational training alongside expanded global AI lab rollouts in the region.",
+    "last_updated": "2026-12-03"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "developing",
-    "summary": "Digital lenders and informal trade associations are actively seeking wholesale funding integration through CREDICORP and financial literacy programs to lower borrowing costs and curb defaults.",
-    "last_updated": "2026-12-02"
+    "summary": "Payment platforms and digital lenders are expanding integration across Pan-African rails while adapting to tighter CBN remittance aggregation and cross-border compliance frameworks.",
+    "last_updated": "2026-12-03"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Press freedom watchdogs and unions have condemned the continued detention of investigative journalists and retained state governors on infamy lists, highlighting executive intolerance toward media oversight.",
-    "last_updated": "2026-12-02"
+    "summary": "Press freedom watchdogs and unions have condemned the continued detention of investigative journalists, while executive and military authorities face growing pushback over courtroom restrictions and suppression.",
+    "last_updated": "2026-12-03"
   }
 ]
