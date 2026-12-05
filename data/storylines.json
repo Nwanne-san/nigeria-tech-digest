@@ -2,61 +2,61 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "INEC has purged over 3 million invalid voter records and warned against AI-driven misinformation ahead of the 2027 polls, while facing administrative friction, opposition warnings over BDC cash limits aiding vote buying, and contentious judicial disputes.",
-    "last_updated": "2026-12-03"
+    "summary": "INEC has decentralized PVC collection to 8,809 wards and published final register schedules ahead of the 2027 polls, while political friction intensifies around Obasanjo's opposition coalition endorsements, pre-election candidate disqualification lawsuits, and ongoing warnings over AI misinformation.",
+    "last_updated": "2026-12-05"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Insecurity remains severe with over 700 killed in Taraba State over three months, compounding regional instability, campaign convoy transit hazards, and ongoing military-police coordination.",
-    "last_updated": "2026-12-03"
+    "summary": "Insecurity remains critical across multiple geopolitical zones, highlighted by lethal raids on Plateau farming communities, transnational drug trafficking convictions at Lagos airports, and interstate commercial truck hijackings along logistics corridors.",
+    "last_updated": "2026-12-05"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "The rapid expansion of autonomous agentic workflows and local on-prem enterprise deployments accelerates demand for robust regulatory frameworks, verifiable hardware-level security, and agent-optimized web standards.",
-    "last_updated": "2026-12-03"
+    "summary": "The rapid expansion of autonomous agentic workflows and local enterprise deployments accelerates demand for robust regulatory frameworks, verifiable hardware security, and optimized server-side queuing and routing architectures.",
+    "last_updated": "2026-12-05"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "US warnings that AI accelerates encryption-breaking threats have forced cloud infrastructure giants like Cloudflare to accelerate post-quantum migration timelines, while enterprise software security tools scale rapidly.",
-    "last_updated": "2026-12-03"
+    "summary": "URGENT NSA advisories and AI-driven cryptanalysis breakthroughs targeting elliptic curve cryptography have forced cloud infrastructure giants and security teams to dramatically accelerate post-quantum migration timelines.",
+    "last_updated": "2026-12-05"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Hyperscalers like AWS are releasing open-weights coding models like Ergo to compete with closed APIs, while database architectures strain under heavy agentic query volumes and high token consumption overhead.",
-    "last_updated": "2026-12-03"
+    "summary": "Cloud providers are launching dynamic LLM routing, deferred multi-turn agent tiers, and graph-grounded knowledge layers (Neo4j + Gemini) to slash token overhead and containerize complex enterprise workflows.",
+    "last_updated": "2026-12-05"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "The CBN faces intense scrutiny over new BDC remittance aggregator rules and dollar cash limits amid political accusations of enabling vote buying, compounding legislative pressure from senate bank charge audits.",
-    "last_updated": "2026-12-03"
+    "summary": "The CBN faces intense scrutiny over new BDC remittance aggregator rules and dollar cash limits amid legislative pressure and sub-national budget expansions totaling trillions of naira for 2027 fiscal planning.",
+    "last_updated": "2026-12-05"
   },
   {
     "name": "Public Health Crises in Nigeria",
     "status": "developing",
-    "summary": "Sub-national healthcare improvements, such as Zamfara's rise in routine immunization performance through technical partnerships, contrast with ongoing funding and infrastructural hurdles.",
-    "last_updated": "2026-12-02"
+    "summary": "Sub-national healthcare improvements, such as Zamfara's rise in routine immunization performance and infrastructural upgrades, contrast with ongoing regional funding and public health hurdles.",
+    "last_updated": "2026-12-05"
   },
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "developing",
-    "summary": "Public and private stakeholders continue to champion digital infrastructure expansion, fiber investments, and technical vocational training alongside expanded global AI lab rollouts in the region.",
-    "last_updated": "2026-12-03"
+    "summary": "Public and private stakeholders continue to champion digital trust frameworks, fiber investments, and technical training alongside expanded enterprise technology conferences across regional hubs.",
+    "last_updated": "2026-12-05"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "developing",
-    "summary": "Payment platforms and digital lenders are expanding integration across Pan-African rails while adapting to tighter CBN remittance aggregation and cross-border compliance frameworks.",
-    "last_updated": "2026-12-03"
+    "summary": "Payment platforms and digital banks are integrating advanced cross-border rails and cloud-based ledgers while adapting to tighter remittance aggregation and compliance frameworks.",
+    "last_updated": "2026-12-05"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Press freedom watchdogs and unions have condemned the continued detention of investigative journalists, while executive and military authorities face growing pushback over courtroom restrictions and suppression.",
-    "last_updated": "2026-12-03"
+    "summary": "Press freedom watchdogs and unions maintain pressure over the detention of investigative journalists, while executive and military authorities face growing pushback regarding courtroom restrictions and suppression.",
+    "last_updated": "2026-12-05"
   }
 ]
