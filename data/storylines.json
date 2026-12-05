@@ -2,61 +2,61 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "INEC has decentralized PVC collection to 8,809 wards and published final register schedules ahead of the 2027 polls, while political friction intensifies around Obasanjo's opposition coalition endorsements, pre-election candidate disqualification lawsuits, and ongoing warnings over AI misinformation.",
+    "summary": "With the January 16, 2027 polls approaching, political friction has sharply intensified through regional campaign attacks, explosive disruptions at opposition venues in Rivers State, court battles disarming state security outfits, and ongoing third-force coalition alignments.",
     "last_updated": "2026-12-05"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Insecurity remains critical across multiple geopolitical zones, highlighted by lethal raids on Plateau farming communities, transnational drug trafficking convictions at Lagos airports, and interstate commercial truck hijackings along logistics corridors.",
+    "summary": "Insecurity remains critical across multiple zones, underscored by a devastating massacre in Plateau State that forced the suspension of campaigns, joint police-military anti-banditry clashes in Sokoto, and the deployment of new technological assets and forest guards.",
     "last_updated": "2026-12-05"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "The rapid expansion of autonomous agentic workflows and local enterprise deployments accelerates demand for robust regulatory frameworks, verifiable hardware security, and optimized server-side queuing and routing architectures.",
+    "summary": "The rapid expansion of agentic workflows, prompt caching mechanics, and OS-level integrations like mcpfs highlight the growing demand for robust regulatory frameworks, secure execution boundaries, and optimized token cost architectures.",
     "last_updated": "2026-12-05"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "URGENT NSA advisories and AI-driven cryptanalysis breakthroughs targeting elliptic curve cryptography have forced cloud infrastructure giants and security teams to dramatically accelerate post-quantum migration timelines.",
+    "summary": "NSA warnings and AI-driven cryptanalysis breakthroughs targeting elliptic curve cryptography have triggered massive capital allocations, such as Binance's $10M post-quantum security initiative, forcing cloud and Web3 teams to accelerate cryptographic migration timelines.",
     "last_updated": "2026-12-05"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Cloud providers are launching dynamic LLM routing, deferred multi-turn agent tiers, and graph-grounded knowledge layers (Neo4j + Gemini) to slash token overhead and containerize complex enterprise workflows.",
+    "summary": "Cloud providers and AI firms are pushing advanced automation tiers like Claude Ship and multimodal world models, shifting developer bottlenecks toward runtime verification, context optimization, and distributed integration testing.",
     "last_updated": "2026-12-05"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "The CBN faces intense scrutiny over new BDC remittance aggregator rules and dollar cash limits amid legislative pressure and sub-national budget expansions totaling trillions of naira for 2027 fiscal planning.",
+    "summary": "Soaring retail energy costs, foreign exchange pressures, and macroeconomic reform impacts continue to squeeze households while international diplomatic engagements like Trump's G20 invite aim to court fresh foreign direct investment.",
     "last_updated": "2026-12-05"
   },
   {
     "name": "Public Health Crises in Nigeria",
     "status": "developing",
-    "summary": "Sub-national healthcare improvements, such as Zamfara's rise in routine immunization performance and infrastructural upgrades, contrast with ongoing regional funding and public health hurdles.",
+    "summary": "Sub-national healthcare improvements contrast with ongoing regional funding hurdles, indoor air pollution risks from biomass fuels, and systemic infrastructural deficits.",
     "last_updated": "2026-12-05"
   },
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "developing",
-    "summary": "Public and private stakeholders continue to champion digital trust frameworks, fiber investments, and technical training alongside expanded enterprise technology conferences across regional hubs.",
+    "summary": "Public and private stakeholders continue to champion digital trust frameworks, fiber investments, and regional youth technical training initiatives like Ogun State's AI and Robotics training programs.",
     "last_updated": "2026-12-05"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "developing",
-    "summary": "Payment platforms and digital banks are integrating advanced cross-border rails and cloud-based ledgers while adapting to tighter remittance aggregation and compliance frameworks.",
+    "summary": "Payment platforms and digital banks are adapting to tighter regulatory compliance and post-quantum cryptographic imperatives while managing cross-border rails and cloud-based ledgers.",
     "last_updated": "2026-12-05"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Press freedom watchdogs and unions maintain pressure over the detention of investigative journalists, while executive and military authorities face growing pushback regarding courtroom restrictions and suppression.",
+    "summary": "Press freedom watchdogs and civil society maintain pressure over the detention of journalists, while legal battles and executive actions regarding courtroom restrictions and security overreach face mounting judicial pushback.",
     "last_updated": "2026-12-05"
   }
 ]
