@@ -2,37 +2,37 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "With the January 16, 2027 polls approaching, political friction has sharply intensified through regional campaign attacks, explosive disruptions at opposition venues in Rivers State, court battles disarming state security outfits, and ongoing third-force coalition alignments.",
+    "summary": "With the January 16, 2027 polls fast approaching, political friction has intensified through regional campaign pledges on Delta seaports, sharp international and domestic criticisms of INEC's operational readiness, opposition queries over sensitive material distribution, and recurring sub-national security flashpoints.",
     "last_updated": "2026-12-05"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Insecurity remains critical across multiple zones, underscored by a devastating massacre in Plateau State that forced the suspension of campaigns, joint police-military anti-banditry clashes in Sokoto, and the deployment of new technological assets and forest guards.",
+    "summary": "Insecurity remains critical, underscored by a devastating massacre in Plateau State that forced a campaign suspension and strict local mobility bans, ongoing anti-banditry clearance sweeps in the North-West, and targeted political assassinations in the South-East.",
     "last_updated": "2026-12-05"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "The rapid expansion of agentic workflows, prompt caching mechanics, and OS-level integrations like mcpfs highlight the growing demand for robust regulatory frameworks, secure execution boundaries, and optimized token cost architectures.",
+    "summary": "The rapid expansion of agentic workflows, Model Context Protocol (MCP) integrations, and autonomous tooling highlights an acute enterprise trust gap, demanding rigorous runtime verification, per-agent identity tokens, and robust security sandboxing.",
     "last_updated": "2026-12-05"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "NSA warnings and AI-driven cryptanalysis breakthroughs targeting elliptic curve cryptography have triggered massive capital allocations, such as Binance's $10M post-quantum security initiative, forcing cloud and Web3 teams to accelerate cryptographic migration timelines.",
+    "summary": "Joint disclosures by OpenAI and Anthropic regarding foundational mathematical vulnerabilities in RSA and Elliptic Curve cryptography\u2014backing NSA warnings\u2014have forced global cloud and Web3 teams to aggressively accelerate post-quantum cryptographic migration timelines to the first half of 2027.",
     "last_updated": "2026-12-05"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Cloud providers and AI firms are pushing advanced automation tiers like Claude Ship and multimodal world models, shifting developer bottlenecks toward runtime verification, context optimization, and distributed integration testing.",
+    "summary": "Cloud providers and AI firms pushing open-weight coding models and frontier assistants face scrutiny over runtime inefficiencies, massive token bloat, and cost-per-successful-task trade-offs, while global enterprise daily adoption lags far behind consumer use.",
     "last_updated": "2026-12-05"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "Soaring retail energy costs, foreign exchange pressures, and macroeconomic reform impacts continue to squeeze households while international diplomatic engagements like Trump's G20 invite aim to court fresh foreign direct investment.",
+    "summary": "Macroeconomic reform pressures continue to squeeze households and spur sub-national fiscal expansions, exemplified by Lagos's record N4.69 trillion budget with heavy debt servicing, transportation support palliatives, and impending agricultural logistics hub rollouts.",
     "last_updated": "2026-12-05"
   },
   {
