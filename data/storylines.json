@@ -2,61 +2,61 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "With the January 16, 2027 polls fast approaching, political friction has intensified following former President Obasanjo's endorsement of the Obi-Kwankwaso ticket, intense opposition queries over presidential absences and campaign violence allegations, and recurring sub-national security flashpoints.",
-    "last_updated": "2026-12-06"
+    "summary": "Political friction ahead of the January 16, 2027 polls intensified as the opposition accused the APC of holding secret meetings with INEC to manipulate voter registers, while INEC set a strict December 20 deadline for material deployment and announced plans to retain contested candidates on ballots despite pending court cases.",
+    "last_updated": "2026-12-07"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Insecurity remains critical, underscored by a devastating massacre in Plateau State that forced nationwide campaign suspensions by major presidential contenders, urban stray-bullet incidents in Kano, ongoing clearance sweeps, and warnings against political intelligence manipulation.",
-    "last_updated": "2026-12-06"
+    "summary": "Insecurity remains critical following a devastating multi-community massacre in Adamawa State by Boko Haram and continuing national outrage over Plateau violence, compounded by alarming police admissions regarding election-period safety guarantees.",
+    "last_updated": "2026-12-07"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "The rapid expansion of agentic workflows and automated code generation highlights an acute enterprise trust and aesthetic gap, evidenced by software engineering backlashes against 'LLM UI slop' and the urgent demand for runtime verification and prompt restraint.",
-    "last_updated": "2026-12-06"
+    "summary": "The rapid expansion of AI-generated content faces profound credibility crises, underscored by Pangram's CEO admitting detection failures on mixed text and escalating enterprise backlashes against linguistic gatekeeping and false accusations.",
+    "last_updated": "2026-12-07"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "Foundational cryptographic vulnerabilities in RSA and Elliptic Curve systems continue to drive aggressive post-quantum migration timelines across global cloud, Web3, and financial ledgers toward the first half of 2027.",
-    "last_updated": "2026-12-06"
+    "summary": "Foundational cryptographic vulnerabilities introduced by AI-assisted code generation have forced rare joint remediation efforts from frontier labs like OpenAI and Anthropic, accelerating enterprise post-quantum migration timelines.",
+    "last_updated": "2026-12-07"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Cloud providers and AI firms pushing coding models and automated tools face scrutiny over token bloat, runtime inefficiencies, and consumer fatigue with superficial algorithmic personalization and year-end app recaps.",
-    "last_updated": "2026-12-06"
+    "summary": "The consumer AI wrapper boom suffered a major correction with the high-profile shutdown of vibe-coding startup Anything, while major platforms like Apple explore agentic app stores and streaming services demonetize AI-generated music.",
+    "last_updated": "2026-12-07"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "Macroeconomic reform pressures continue to squeeze households and drive equities valuations ahead of underlying earnings, while Lagos and national authorities deploy festive traffic gangs and infrastructure investments to manage economic velocity.",
-    "last_updated": "2026-12-06"
+    "summary": "Macroeconomic stabilization clashes with intense public cost-of-living pressures as the Federal Government releases a 100-reform scorecard highlighting $54B reserves and surging oil output values, even as opposition leaders challenge reform metrics.",
+    "last_updated": "2026-12-07"
   },
   {
     "name": "Public Health Crises in Nigeria",
     "status": "developing",
-    "summary": "A severe $290 million funding gap threatens Nigeria's drug-resistant tuberculosis and antimicrobial resistance programs, even as localized multi-lingual health translation hackathons bridge critical grassroots communication barriers.",
+    "summary": "A severe $290 million funding gap continues to threaten Nigeria's drug-resistant tuberculosis and antimicrobial resistance programs, while localized health translation and grassroots initiatives strive to bridge communication barriers.",
     "last_updated": "2026-12-06"
   },
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "developing",
-    "summary": "Public and private stakeholders continue to champion digital trust frameworks and youth innovation funding, highlighted by private banking commitments for student tech funds and regional technical training initiatives.",
-    "last_updated": "2026-12-06"
+    "summary": "Digital infrastructure expansion via Project BRIDGE and private-sector partnerships continue to drive youth technical training and regional connectivity upgrades across secondary Nigerian tech hubs.",
+    "last_updated": "2026-12-07"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "developing",
-    "summary": "Payment platforms and digital banks are adapting to tighter regulatory compliance, post-quantum cryptographic imperatives, and the pressure for strict cloud-native cost optimization and operational profitability.",
-    "last_updated": "2026-12-06"
+    "summary": "Payment platforms, digital banks, and industrial conglomerates are aligning with tighter regulatory compliance, post-quantum cryptographic imperatives, and strategic state-capitalist collaborations like Naira-for-Crude.",
+    "last_updated": "2026-12-07"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "President Tinubu's assent to the FCT High Court Act expanding judges from 75 to 100 provides a structural counterweight to judicial backlogs, intersecting with ongoing press freedom pressures and judicial pushback against executive overreach.",
-    "last_updated": "2026-12-06"
+    "summary": "Sub-national political actors continue to weaponize legal petitions and administrative pressure against government critics and online commentators, contrasting with civil society warnings against rising authoritarian overreach.",
+    "last_updated": "2026-12-07"
   }
 ]
