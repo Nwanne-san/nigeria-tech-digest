@@ -2,61 +2,67 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "Political friction ahead of the January 16, 2027 polls intensified as the opposition accused the APC of holding secret meetings with INEC to manipulate voter registers, while INEC set a strict December 20 deadline for material deployment and announced plans to retain contested candidates on ballots despite pending court cases.",
-    "last_updated": "2026-12-07"
+    "summary": "Political friction ahead of the January 16, 2027 polls intensified as the opposition NDC unveiled its 2027 manifesto promising a fuel subsidy return and 10% GDP growth, clashing with the incumbent administration's defense of painful economic reforms and ongoing debates over voter register security.",
+    "last_updated": "2026-12-09"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Insecurity remains critical following a devastating multi-community massacre in Adamawa State by Boko Haram and continuing national outrage over Plateau violence, compounded by alarming police admissions regarding election-period safety guarantees.",
-    "last_updated": "2026-12-07"
+    "summary": "Insecurity remains critical following a surge in the Plateau State massacre death toll to 106, alongside ongoing national outrage over regional violence, prompting President Tinubu to launch the 2027 Armed Forces Remembrance emblem as security forces brace for election-period challenges.",
+    "last_updated": "2026-12-09"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "The rapid expansion of AI-generated content faces profound credibility crises, underscored by Pangram's CEO admitting detection failures on mixed text and escalating enterprise backlashes against linguistic gatekeeping and false accusations.",
-    "last_updated": "2026-12-07"
+    "summary": "The rapid expansion of AI capabilities faces profound regulatory friction, underscored by Microsoft President Brad Smith's high-profile warnings regarding autonomous AI evasion and 'neuralese' communication, alongside intensifying policy battles over pre-release testing mandates.",
+    "last_updated": "2026-12-09"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "Foundational cryptographic vulnerabilities introduced by AI-assisted code generation have forced rare joint remediation efforts from frontier labs like OpenAI and Anthropic, accelerating enterprise post-quantum migration timelines.",
-    "last_updated": "2026-12-07"
+    "summary": "Foundational cryptographic vulnerabilities independently discovered by frontier AI models have forced strict usage updates from labs like Anthropic, banning Claude from researching exploits that threaten internet encryption standards.",
+    "last_updated": "2026-12-09"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "The consumer AI wrapper boom suffered a major correction with the high-profile shutdown of vibe-coding startup Anything, while major platforms like Apple explore agentic app stores and streaming services demonetize AI-generated music.",
-    "last_updated": "2026-12-07"
+    "summary": "Enterprise adoption of autonomous agentic workflows is accelerating rapidly, supported by the introduction of standards like Workload Authorization Grant (WAG) to replace shared API keys and massive venture capital surges into physical AI and robotics infrastructure startups like Mecka.",
+    "last_updated": "2026-12-09"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "Macroeconomic stabilization clashes with intense public cost-of-living pressures as the Federal Government releases a 100-reform scorecard highlighting $54B reserves and surging oil output values, even as opposition leaders challenge reform metrics.",
-    "last_updated": "2026-12-07"
+    "summary": "Macroeconomic stabilization faces severe year-end pressures as the naira weakens past N1,800 per pound amidst festive FX demand, even as private-sector business activity expands for a sixth consecutive month and inflation perception indices moderate.",
+    "last_updated": "2026-12-09"
   },
   {
     "name": "Public Health Crises in Nigeria",
     "status": "developing",
-    "summary": "A severe $290 million funding gap continues to threaten Nigeria's drug-resistant tuberculosis and antimicrobial resistance programs, while localized health translation and grassroots initiatives strive to bridge communication barriers.",
-    "last_updated": "2026-12-06"
+    "summary": "The federal government's recent agreement to a 30% salary increase for health sector unions seeks to stabilize medical labor relations, even as structural funding gaps continue to challenge drug-resistant tuberculosis and antimicrobial resistance programs.",
+    "last_updated": "2026-12-09"
   },
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "developing",
-    "summary": "Digital infrastructure expansion via Project BRIDGE and private-sector partnerships continue to drive youth technical training and regional connectivity upgrades across secondary Nigerian tech hubs.",
+    "summary": "Digital infrastructure expansion and private-sector partnerships continue to drive youth technical training and regional connectivity upgrades across secondary Nigerian tech hubs in anticipation of growing digital workforce demands.",
     "last_updated": "2026-12-07"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "developing",
-    "summary": "Payment platforms, digital banks, and industrial conglomerates are aligning with tighter regulatory compliance, post-quantum cryptographic imperatives, and strategic state-capitalist collaborations like Naira-for-Crude.",
-    "last_updated": "2026-12-07"
+    "summary": "Payment platforms, digital banks, and industrial conglomerates like Dangote Group are aligning with tighter regulatory compliance, post-quantum cryptographic imperatives, and strategic long-term industrial consolidation visions.",
+    "last_updated": "2026-12-09"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Sub-national political actors continue to weaponize legal petitions and administrative pressure against government critics and online commentators, contrasting with civil society warnings against rising authoritarian overreach.",
-    "last_updated": "2026-12-07"
+    "summary": "Civil society groups and bodies like the NHRC and NBA have issued sharp warnings against potential political abuse of the newly signed State Police law by governors, highlighting ongoing risks to press freedom and civic dissent ahead of the 2027 polls.",
+    "last_updated": "2026-12-09"
+  },
+  {
+    "name": "State Police Constitutional Reform (Nigeria)",
+    "status": "escalating",
+    "summary": "President Bola Tinubu signed the Sixth Alteration Bill 2026 transferring policing to the concurrent legislative list, triggering intense debates over state funding sustainability, potential executive overreach, and a 14-day AGF national policing framework mandate.",
+    "last_updated": "2026-12-09"
   }
 ]
