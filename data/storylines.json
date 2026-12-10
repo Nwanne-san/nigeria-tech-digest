@@ -2,67 +2,67 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "Friction ahead of the January 16, 2027 polls intensified as cabinet ministers clashed with former President Obasanjo over his endorsement of the opposition NDC, while debates over campaign financing, civil society anti-corruption warnings, and INEC's logistical security readiness in Borno took center stage.",
-    "last_updated": "2026-12-09"
+    "summary": "Friction ahead of the January 16, 2027 polls intensified as opposition candidates like Atiku Abubakar vowed to tackle hardship and insecurity, while governors across party lines condemned political violence and stakeholders debated campaign financing and electoral security.",
+    "last_updated": "2026-12-10"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Insecurity remains severe following a devastating Boko Haram raid in Adamawa State that killed 14 people and a school attack in Kogi State affecting 25 students, compounding national security anxieties alongside ongoing election-period operational challenges.",
-    "last_updated": "2026-12-09"
+    "summary": "National security anxieties reached new heights following a devastating secondary school attack in Kogi State involving 25 abducted students and a teacher's death, contrasting with stories of inter-communal solidarity in Plateau and violent mob unrest in Kaduna.",
+    "last_updated": "2026-12-10"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "Regulatory and architectural friction is mounting around autonomous agentic workflows as frontier labs experience accelerated self-improvement loops, prompting urgent policy debates over safety mandates and automated research oversight.",
-    "last_updated": "2026-12-09"
+    "summary": "Regulatory and legal friction intensified as U.S. lawmakers drafted restrictive legislation on open-weights models and OpenAI rolled out aggressive safety interventions amidst mounting lawsuits over violent content moderation.",
+    "last_updated": "2026-12-10"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "Frontier AI capabilities continue to trigger strict usage updates across labs as automated hacking and exploit-research automation outpace current defensive protocols, raising broader cybersecurity concerns.",
-    "last_updated": "2026-12-09"
+    "summary": "The proliferation of automated agents triggered new infrastructure responses, highlighted by the launch of trust startup Foil to distinguish legitimate software agents from malicious bots and automated exploit traffic.",
+    "last_updated": "2026-12-10"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Enterprise adoption reached a major milestone with Google Cloud's rollout of 300+ Model Context Protocol (MCP) connectors and validated partner plugins, while startup Exa Labs secured a $7 billion valuation to build dedicated AI agent search infrastructure.",
-    "last_updated": "2026-12-09"
+    "summary": "Verticalized enterprise AI reached record valuations with Valkai hitting $1.5 billion for life-sciences agents, while developer tooling advanced with open-source local inference plugins for GGUF models.",
+    "last_updated": "2026-12-10"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "Macroeconomic stabilization faces year-end pressures amid festive FX demand and revised 2026 budget realities featuring heavy debt servicing allocations, even as CBN Governor Olayemi Cardoso prepares to assume the global chairmanship of the Islamic Financial Services Board.",
-    "last_updated": "2026-12-09"
+    "summary": "Monetary tightening reached year-end peaks as the CBN raised 364-day Treasury Bill rates to 17.75% and the naira hovered near N1,393/$ against renewed global dollar strength, even as self-funded infrastructure projects like the Lagos airport overhaul progressed.",
+    "last_updated": "2026-12-10"
   },
   {
     "name": "Public Health Crises in Nigeria",
     "status": "developing",
-    "summary": "Health sector labor relations remain a focal point for stabilization following recent salary agreements, though structural funding gaps continue to challenge antimicrobial resistance and specialized medical care programs.",
-    "last_updated": "2026-12-09"
+    "summary": "Sub-national healthcare infrastructure expansion advanced, exemplified by Yobe State's groundbreaking for a specialized kidney center to combat regional chronic kidney disease burdens.",
+    "last_updated": "2026-12-10"
   },
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "developing",
-    "summary": "Private-sector partnerships and sub-national digital education investments continue to drive technical training initiatives across secondary tech hubs in anticipation of growing workforce demands.",
-    "last_updated": "2026-12-09"
+    "summary": "NELFUND aggressively tackled misinformation regarding student loans, clarifying non-punitive income-contingent repayment terms for over 1.2 million young beneficiaries navigating tertiary education and career transitions.",
+    "last_updated": "2026-12-10"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "developing",
-    "summary": "Financial platforms and industrial conglomerates are aligning with tighter regulatory compliance, multilateral renewable energy financing, and post-quantum cryptographic imperatives.",
-    "last_updated": "2026-12-09"
+    "summary": "Commercial banking infrastructure received a major boost through multilateral partnerships, including a $40 million World Bank/IFC agreement with FCMB to expand SME and agricultural lending.",
+    "last_updated": "2026-12-10"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Civil society bodies and diplomatic missions are actively confronting digital disinformation and potential political abuse of governance frameworks, exemplified by diplomatic pushback against viral misinformation campaigns.",
-    "last_updated": "2026-12-09"
+    "summary": "Sub-national anti-corruption bodies ramped up enforcement and asset recoveries, while civil society organizations actively monitored governance transparency and political speech ahead of general elections.",
+    "last_updated": "2026-12-10"
   },
   {
     "name": "State Police Constitutional Reform (Nigeria)",
     "status": "escalating",
-    "summary": "The constitutional devolution of policing to the concurrent legislative list continues to trigger intense legal and administrative debates regarding sub-national funding sustainability and school security enforcement across Nigerian states.",
-    "last_updated": "2026-12-09"
+    "summary": "Implementation debates surrounding President Tinubu's assent to the state police constitutional amendment took center stage as leaders like Bishop Kukah and EU envoys warned against political interference and sub-national authoritarian abuse.",
+    "last_updated": "2026-12-10"
   }
 ]
