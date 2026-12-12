@@ -2,38 +2,38 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "Friction ahead of the January 16, 2027 polls intensified as regional governors sparred over armed militias like Iru Ekun, while parties finalized agent uploads and political actors debated the electoral timing of security reforms.",
-    "last_updated": "2026-12-11"
+    "summary": "Friction ahead of the January 16, 2027 polls intensified as the APC clashed with opposition figures like Atiku Abubakar over international ad campaigns, while third-party coalitions and regional campaigns ramped up polarization.",
+    "last_updated": "2026-12-12"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "National security anxieties deepened following allegations of armed terrorist relocation into Plateau State, compounding ongoing concerns over infrastructure corridor extortion and emergency humanitarian deficits.",
-    "last_updated": "2026-12-11"
+    "summary": "National security pressures mounted following deadly insurgent attacks on Yobe security facilities, Plateau community massacres prompting federal reconstruction orders, and a blunt 'state of war' directive to new military generals.",
+    "last_updated": "2026-12-12"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "Regulatory scrutiny on AI and open-source infrastructure intensified globally, mirrored by public debates on automated discourse and the rise of daily consumer AI adoption across emerging markets.",
-    "last_updated": "2026-12-11"
+    "summary": "Global regulatory and market scrutiny over automated systems continued to accelerate, mirrored by local digital strategy shifts toward Answer Engine Optimization as AI discovery supplants traditional search.",
+    "last_updated": "2026-12-12"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "Supply chain vulnerabilities came to the forefront following critical unpatched security flaws discovered in foundational Python parsing libraries like orjson, threatening major downstream AI frameworks.",
-    "last_updated": "2026-12-11"
+    "summary": "Cloud security advisories highlighted the growing threat of machine-speed account takeovers and LLMJacking, driving urgent enterprise adoption of Workload Identity Federation and automated graph-based threat analysis.",
+    "last_updated": "2026-12-12"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Enterprise adoption of AI and developer tools surged, highlighted by high user spending on coding assistants and cloud infrastructure alongside massive everyday mobile AI engagement across Africa.",
-    "last_updated": "2026-12-11"
+    "summary": "Enterprise AI development leaped forward with frontier releases featuring native multimodal audio/video processing and 24-hour autonomous coding persistence, pushing software engineering teams toward agentic orchestration.",
+    "last_updated": "2026-12-12"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "Monetary management faced year-end pressures as the official-parallel FX market spread widened toward \u20a695.50 and the parallel rate climbed to \u20a61,491/USD amid surging interbank trading volumes.",
-    "last_updated": "2026-12-11"
+    "summary": "Year-end macroeconomic tightening persisted as corporate borrowers and issuers leveraged high-yield non-interest commercial paper offerings to navigate liquidity constraints.",
+    "last_updated": "2026-12-12"
   },
   {
     "name": "Public Health Crises in Nigeria",
@@ -44,8 +44,8 @@
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "developing",
-    "summary": "Digital education expansion accelerated as examination bodies like WAEC aggressively targeted an 80% increase in computer-based testing adoption for 2027.",
-    "last_updated": "2026-12-11"
+    "summary": "Digital education expansion accelerated through international partnerships like UNDP and TETFund retrofitting university innovation hubs to bridge academic research with market enterprise.",
+    "last_updated": "2026-12-12"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
@@ -56,13 +56,13 @@
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Civil society figures and human rights watchdogs maintained pressure on federal and sub-national administrations regarding security responses, resource transparency, and governance standards ahead of elections.",
-    "last_updated": "2026-12-11"
+    "summary": "Civil society figures and political actors engaged in sharp rhetorical battles over state authority, free expression, and governance standards as pre-election legal maneuvers intensified.",
+    "last_updated": "2026-12-12"
   },
   {
     "name": "State Police Constitutional Reform (Nigeria)",
     "status": "escalating",
-    "summary": "Political positioning around the newly signed state police constitutional framework intensified, with opposition actors questioning implementation timelines and safeguards against partisan abuse.",
-    "last_updated": "2026-12-11"
+    "summary": "Sub-national security positioning intensified as state governments navigated regional security enforcement, police probes into non-state agitators, and the ongoing rollout of decentralized policing frameworks.",
+    "last_updated": "2026-12-12"
   }
 ]
