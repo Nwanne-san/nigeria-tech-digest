@@ -2,67 +2,67 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "Friction ahead of the January 16, 2027 polls intensified as the APC clashed with opposition figures like Atiku Abubakar over international ad campaigns and diaspora optics, while localized party clashes and arrests mounted.",
+    "summary": "Friction ahead of the January 16, 2027 polls intensified as the APC clashed with opposition figures like Atiku Abubakar over campaign violence in Port Harcourt and diaspora optics, while Peter Obi rallied voters against vote-buying.",
     "last_updated": "2026-12-12"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "National security pressures mounted following deadly insurgent attacks on Yobe security and customs facilities, Plateau community massacres prompting calls for long-delayed white paper releases, and sub-national political crackdowns.",
+    "summary": "National security pressures mounted following deadly insurgent massacres in Adamawa and Plateau states, prompting MACBAN to accuse authorities of selective victim recognition and state governors to impose night motorcycle bans.",
     "last_updated": "2026-12-12"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "Global regulatory and market scrutiny over automated systems continued to accelerate, compounded by empirical discoveries of 'search smuggling' where LLMs manufacture biased research to confirm preliminary guesses.",
+    "summary": "Global regulatory and legislative pressure accelerated as departing safety insiders from OpenAI and Anthropic joined advocacy groups to push for state-level compute caps and mandatory safety waiting periods.",
     "last_updated": "2026-12-12"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "Cloud security advisories and major platform deprecations\u2014such as Microsoft Entra ID retiring SMS MFA by February 2027\u2014highlighted urgent enterprise migration toward phish-resistant standards.",
+    "summary": "Innovative defenses emerged against autonomous cyberattacks, including security researchers successfully deploying classic video game traps to distract and derail malicious AI agent workflows.",
     "last_updated": "2026-12-12"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Enterprise AI development leaped forward with frontier releases like GPT-6.3 Astra featuring native multimodal audio/video processing and 24-hour autonomous coding persistence, reshaping developer workflows.",
+    "summary": "Frontier AI development advanced rapidly alongside intense public disclosures revealing the massive physical water and energy resource footprints required to sustain hyperscale query volumes.",
     "last_updated": "2026-12-12"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "Year-end macroeconomic tightening and fiscal budget cuts persisted, inflicting cash-flow pressures on infrastructure contractors while sub-national governments pursued digital financial overhauls.",
+    "summary": "Macroeconomic tightening and high interest rate environments continued to squeeze commercial bank funding costs and net interest margins, affecting corporate lending dynamics across the financial sector.",
     "last_updated": "2026-12-12"
   },
   {
     "name": "Public Health Crises in Nigeria",
     "status": "developing",
-    "summary": "Sub-national health infrastructure challenges remained acute alongside nationwide regulatory crackdowns by NAFDAC targeting billions in counterfeit and substandard products.",
+    "summary": "Sub-national health infrastructure challenges remained acute alongside ongoing regulatory enforcement and state-level administrative measures to cushion workers against economic inflation.",
     "last_updated": "2026-12-12"
   },
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "developing",
-    "summary": "Digital education expansion continued through institutional modernization, while software engineering communities confronted the existential impact of generative coding agents on manual problem-solving like Advent of Code.",
+    "summary": "Digital education expansion continued alongside software engineering adaptations to generative coding agents, prompting new concerns over pipeline congestion and CI/CD code commit bottlenecks.",
     "last_updated": "2026-12-12"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "developing",
-    "summary": "Telecom giant MTN expanded into e-commerce with merchant tooling to compete with legacy players, while virtual cards and digital rails powered cross-border and local merchant operations.",
+    "summary": "Financial institutions and payment providers navigated high funding costs and tight monetary policies while expanding digital infrastructure and merchant services to support local commerce.",
     "last_updated": "2026-12-12"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Civil society figures, state governments, and federal prosecutors engaged in sharp legal and rhetorical battles over free expression, cyberstalking laws, and pre-election political maneuvers.",
+    "summary": "Civil society figures and political parties engaged in sharp rhetorical battles over free expression, internal party discipline regarding the 'Rainbow Coalition', and pre-election political maneuvers.",
     "last_updated": "2026-12-12"
   },
   {
     "name": "State Police Constitutional Reform (Nigeria)",
     "status": "escalating",
-    "summary": "Sub-national security positioning intensified as state governments navigated regional enforcement, police probes into non-state agitators, and the ongoing rollout of decentralized policing frameworks ahead of 2027.",
+    "summary": "Sub-national security positioning intensified as joint federal-state operations, such as forest sweeps by the Nigerian Army and Edo State Security Corps, demonstrated growing decentralized enforcement.",
     "last_updated": "2026-12-12"
   }
 ]
