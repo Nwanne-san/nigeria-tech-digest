@@ -2,20 +2,20 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "Friction ahead of the January 16, 2027 polls intensified as international propaganda battles erupted over anti-Tinubu billboards in Miami, alongside renewed clashes, campaign disruptions, and legal challenges over voter registration and electoral compliance.",
-    "last_updated": "2026-12-13"
+    "summary": "Friction ahead of the January 16, 2027 polls intensified as international propaganda battles erupted over anti-Tinubu billboards in Miami, alongside renewed clashes, campaign disruptions in Rivers State, and legal challenges over voter registration and electoral compliance.",
+    "last_updated": "2026-12-14"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "National security pressures mounted following joint military-DSS operations arresting border migrants in Yobe and highway ambushes in Osun, prompting sub-national leaders to ramp up regional security deployment.",
-    "last_updated": "2026-12-13"
+    "summary": "National security pressures mounted following ACLED rankings placing Nigeria second globally in conflict deaths, alongside mass school abductions in Kogi, sacred site desecration in Nasarawa, and ECOWAS counter-terrorism funding deployments.",
+    "last_updated": "2026-12-14"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "Global regulatory momentum intensified as international leaders coordinated plans for binding safety guardrails and executive oversight, contrasting sharply with user and enterprise demands for rapid global accessibility.",
-    "last_updated": "2026-12-13"
+    "summary": "Global regulatory momentum intensified as consumer pushback against unverified synthetic media ('AI slop') surged, forcing platforms to deploy human-verification features amidst ongoing copyright litigation against major AI developers.",
+    "last_updated": "2026-12-14"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
@@ -32,20 +32,20 @@
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "Robust macroeconomic growth and soaring foreign reserves provided fiscal relief, though restrictive monetary conditions continued to drive urban housing deficits and squeeze corporate liquidity structures.",
-    "last_updated": "2026-12-13"
+    "summary": "A steep $1.06 billion foreign exchange reserve drop in early December exacerbated monetary tightening, squeezing corporate liquidity structures and heightening currency stabilization pressures.",
+    "last_updated": "2026-12-14"
   },
   {
     "name": "Public Health Crises in Nigeria",
     "status": "developing",
-    "summary": "Sub-national health challenges persisted alongside strict regulatory enforcement, including NAFDAC compliance mandates and digital transformation targets heading toward 2027.",
-    "last_updated": "2026-12-13"
+    "summary": "Federal health insurance enrolment expansion targets and primary healthcare revitalization funds continued alongside sub-national health challenge management heading toward 2027.",
+    "last_updated": "2026-12-14"
   },
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "developing",
-    "summary": "Digital education expansions continued alongside software engineering adaptations to generative coding agents, shifting developer productivity metrics and pushing technical talent toward global cloud architectures.",
-    "last_updated": "2026-12-13"
+    "summary": "University curriculum overhaul demands and institutional digital transformations highlighted systemic gaps, driving technical talent toward open-source contributions and cloud architectures.",
+    "last_updated": "2026-12-14"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
@@ -56,13 +56,13 @@
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Civil society figures and journalists faced mounting physical hazards and political intolerance amid escalating pre-election tensions and violent campaign disruptions.",
-    "last_updated": "2026-12-13"
+    "summary": "The Nigerian Press Organisation (NPO) formally rejected House Bill 2532 seeking state control of journalism, as media practitioners faced mounting physical hazards and pre-election friction.",
+    "last_updated": "2026-12-14"
   },
   {
     "name": "State Police Constitutional Reform (Nigeria)",
     "status": "escalating",
-    "summary": "Sub-national security positioning accelerated following highway attacks and border inflows, with governors aggressively demanding operational control over localized security apparatuses ahead of nationwide policing bill debates.",
-    "last_updated": "2026-12-13"
+    "summary": "Debates over state police shifted to an unresolved funding crisis following constitutional amendments, with governors facing severe fiscal hurdles to sustain operational payrolls without federal bailouts.",
+    "last_updated": "2026-12-14"
   }
 ]
