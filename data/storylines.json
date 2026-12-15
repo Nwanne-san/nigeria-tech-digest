@@ -2,37 +2,37 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "Friction ahead of the January 16, 2027 polls intensified as the Nigerian Air Force airlifted 273 tonnes of sensitive electoral materials, the Federal Character Commission faced severe institutional criticism over fair representation gaps, and pre-election violence disrupted opposition meetings in Edo State.",
+    "summary": "Preparations for the January 16, 2027 polls advanced as INEC presented a verified voter register of over 100 million and warned against fresh audits, while civil society groups flagged concerns over ad hoc staff partisanship and political violence in Edo State.",
     "last_updated": "2026-12-15"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "National security pressures mounted following deadly insurgent attacks on Customs officers in Yobe and mass school abductions in Kogi, prompting high-level police deployments and joint intelligence arrests in Plateau State.",
+    "summary": "Security forces intensified operations, resulting in major illicit drug seizures in Gombe and kidnapping arrests in Kano, alongside heightened advisory warnings for festive season public outreaches.",
     "last_updated": "2026-12-15"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "Global regulatory momentum intensified as major tech platforms deployed autonomous agentic features like Google's Gemini assistant and OpenAI's Skydive, escalating data privacy scrutiny and browser-level automation challenges.",
+    "summary": "Regulatory interventions expanded globally as the UK's CMA ordered Meta to allow rival AI agents on WhatsApp, and South Africa moved forward with its National AI Policy amid unresolved funding queries.",
     "last_updated": "2026-12-15"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "Frontier AI development expanded into high-speed desktop execution and persistent JavaScript virtual machine REPLs (OpenCode Psychoscript) to prevent helper code redundancy, while cloud security defenses evolved to manage complex agentic workflows.",
+    "summary": "Developer tooling evolved to handle rapid AI coding agents, with tools like LocalStack introducing localized SaaS emulators to prevent risky, live API hammering during automated testing workflows.",
     "last_updated": "2026-12-15"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Frontier models advanced rapidly into agentic web navigation and desktop control, while nuclear fission startups like Antares Nuclear secured massive funding to power soaring enterprise AI computational workloads.",
+    "summary": "Chip market pressures intensified as Nvidia granted major cloud providers like Amazon and Meta extended payment terms up to a year, driven by soaring global computational workloads.",
     "last_updated": "2026-12-15"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "Macroeconomic restructuring under currency devaluation and subsidy removals forced domestic reindustrialization efforts, even as corporate liquidity pressures and budgetary expansions in key states like Kano drove fiscal strategies ahead of 2027.",
+    "summary": "The CBN unveiled the Federation Account OneView System targeting Q1 2027 digital fiscal reporting for all tiers of government, aligning monetary policy frameworks with real-time financial tracking.",
     "last_updated": "2026-12-15"
   },
   {
@@ -44,13 +44,13 @@
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "escalating",
-    "summary": "The Federal Ministry of Communications partnered with Google to announce 100,000 fully funded tech scholarships under the 3MTT program starting January 2027, addressing systemic engineering skills gaps.",
+    "summary": "Amid rapid data center construction across Africa, industry talent bottlenecks became more pronounced, heightening the urgency for engineering and infrastructure training programs ahead of 2027 localization deadlines.",
     "last_updated": "2026-12-15"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "developing",
-    "summary": "Formalized regulatory frameworks for digital assets and trade facilitation\u2014such as the National Single Window export module\u2014matured amid tight macroeconomic conditions and evolving enterprise digital infrastructure demands.",
+    "summary": "Industry leaders advocated for localized AI integration models such as social finance, while corporate debt issuances like MEA Energy's N100bn commercial paper supported downstream trading liquidity.",
     "last_updated": "2026-12-15"
   },
   {
@@ -62,7 +62,7 @@
   {
     "name": "State Police Constitutional Reform (Nigeria)",
     "status": "escalating",
-    "summary": "Debates over state police and sub-national security oversight intensified as the Oyo State Assembly ordered probes into non-state security outfits following executive orders, clashing with fiscal insolvency concerns.",
+    "summary": "Debates over state police gained powerful momentum as FCT Minister Nyesom Wike publicly endorsed decentralization, arguing that operational benefits outweigh risks of gubernatorial abuse.",
     "last_updated": "2026-12-15"
   }
 ]
