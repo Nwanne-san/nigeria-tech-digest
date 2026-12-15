@@ -2,38 +2,38 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "Friction ahead of the January 16, 2027 polls intensified as international propaganda battles erupted over anti-Tinubu billboards in Miami, alongside renewed clashes, campaign disruptions in Rivers State, and legal challenges over voter registration and electoral compliance.",
-    "last_updated": "2026-12-14"
+    "summary": "Friction ahead of the January 16, 2027 polls intensified as the Nigerian Air Force airlifted 273 tonnes of sensitive electoral materials, the Federal Character Commission faced severe institutional criticism over fair representation gaps, and pre-election violence disrupted opposition meetings in Edo State.",
+    "last_updated": "2026-12-15"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "National security pressures mounted following ACLED rankings placing Nigeria second globally in conflict deaths, alongside mass school abductions in Kogi, sacred site desecration in Nasarawa, and ECOWAS counter-terrorism funding deployments.",
-    "last_updated": "2026-12-14"
+    "summary": "National security pressures mounted following deadly insurgent attacks on Customs officers in Yobe and mass school abductions in Kogi, prompting high-level police deployments and joint intelligence arrests in Plateau State.",
+    "last_updated": "2026-12-15"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "Global regulatory momentum intensified as consumer pushback against unverified synthetic media ('AI slop') surged, forcing platforms to deploy human-verification features amidst ongoing copyright litigation against major AI developers.",
-    "last_updated": "2026-12-14"
+    "summary": "Global regulatory momentum intensified as major tech platforms deployed autonomous agentic features like Google's Gemini assistant and OpenAI's Skydive, escalating data privacy scrutiny and browser-level automation challenges.",
+    "last_updated": "2026-12-15"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "Frontier AI development expanded into programmatic media generation and code-driven simulations, while security researchers engineered novel cloud defense mechanisms using video game honeypots to disrupt autonomous cyber agents.",
-    "last_updated": "2026-12-13"
+    "summary": "Frontier AI development expanded into high-speed desktop execution and persistent JavaScript virtual machine REPLs (OpenCode Psychoscript) to prevent helper code redundancy, while cloud security defenses evolved to manage complex agentic workflows.",
+    "last_updated": "2026-12-15"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Frontier models like GPT-6.3 Astra advanced rapidly into full-stack multi-language compilation and media rendering, transforming software engineering paradigms and accelerating automotive edge-AI deployments.",
-    "last_updated": "2026-12-13"
+    "summary": "Frontier models advanced rapidly into agentic web navigation and desktop control, while nuclear fission startups like Antares Nuclear secured massive funding to power soaring enterprise AI computational workloads.",
+    "last_updated": "2026-12-15"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "A steep $1.06 billion foreign exchange reserve drop in early December exacerbated monetary tightening, squeezing corporate liquidity structures and heightening currency stabilization pressures.",
-    "last_updated": "2026-12-14"
+    "summary": "Macroeconomic restructuring under currency devaluation and subsidy removals forced domestic reindustrialization efforts, even as corporate liquidity pressures and budgetary expansions in key states like Kano drove fiscal strategies ahead of 2027.",
+    "last_updated": "2026-12-15"
   },
   {
     "name": "Public Health Crises in Nigeria",
@@ -43,26 +43,26 @@
   },
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
-    "status": "developing",
-    "summary": "University curriculum overhaul demands and institutional digital transformations highlighted systemic gaps, driving technical talent toward open-source contributions and cloud architectures.",
-    "last_updated": "2026-12-14"
+    "status": "escalating",
+    "summary": "The Federal Ministry of Communications partnered with Google to announce 100,000 fully funded tech scholarships under the 3MTT program starting January 2027, addressing systemic engineering skills gaps.",
+    "last_updated": "2026-12-15"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "developing",
-    "summary": "Formalized regulatory frameworks for digital assets and crypto exchanges matured amid tight macroeconomic conditions and evolving enterprise digital infrastructure demands.",
-    "last_updated": "2026-12-13"
+    "summary": "Formalized regulatory frameworks for digital assets and trade facilitation\u2014such as the National Single Window export module\u2014matured amid tight macroeconomic conditions and evolving enterprise digital infrastructure demands.",
+    "last_updated": "2026-12-15"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "The Nigerian Press Organisation (NPO) formally rejected House Bill 2532 seeking state control of journalism, as media practitioners faced mounting physical hazards and pre-election friction.",
+    "summary": "Media practitioners faced mounting physical hazards and pre-election friction alongside ongoing legal and legislative pushback against state control of journalism.",
     "last_updated": "2026-12-14"
   },
   {
     "name": "State Police Constitutional Reform (Nigeria)",
     "status": "escalating",
-    "summary": "Debates over state police shifted to an unresolved funding crisis following constitutional amendments, with governors facing severe fiscal hurdles to sustain operational payrolls without federal bailouts.",
-    "last_updated": "2026-12-14"
+    "summary": "Debates over state police and sub-national security oversight intensified as the Oyo State Assembly ordered probes into non-state security outfits following executive orders, clashing with fiscal insolvency concerns.",
+    "last_updated": "2026-12-15"
   }
 ]
