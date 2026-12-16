@@ -2,67 +2,67 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "Preparations for the January 16, 2027 polls advanced as INEC presented a verified voter register of over 100 million and warned against fresh audits, while civil society groups flagged concerns over ad hoc staff partisanship and political violence in Edo State.",
-    "last_updated": "2026-12-15"
+    "summary": "Preparations for the January 16, 2027 polls intensified as the APC campaigned in Bayelsa and INEC warned transport unions against logistics delays, while civil society monitored pre-election legal friction across regions.",
+    "last_updated": "2026-12-16"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Security forces intensified operations, resulting in major illicit drug seizures in Gombe and kidnapping arrests in Kano, alongside heightened advisory warnings for festive season public outreaches.",
-    "last_updated": "2026-12-15"
+    "summary": "Security agencies reported gains in anti-terror operations and sub-national DDR frameworks, even as police deployed specialized tactical units to respond to localized attacks in Osun State.",
+    "last_updated": "2026-12-16"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "Regulatory interventions expanded globally as the UK's CMA ordered Meta to allow rival AI agents on WhatsApp, and South Africa moved forward with its National AI Policy amid unresolved funding queries.",
-    "last_updated": "2026-12-15"
+    "summary": "Regulatory boundaries expanded globally with ECOWAS warning against autonomous weapon systems in conflicts, alongside ongoing global interventions in AI agent access and regional policy frameworks.",
+    "last_updated": "2026-12-16"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "Developer tooling evolved to handle rapid AI coding agents, with tools like LocalStack introducing localized SaaS emulators to prevent risky, live API hammering during automated testing workflows.",
-    "last_updated": "2026-12-15"
+    "summary": "Cybersecurity readiness took center stage following enterprise disclosures of AI-driven cyberattacks crashing major financial systems, pushing engineers toward zero-trust microsegmentation.",
+    "last_updated": "2026-12-16"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Chip market pressures intensified as Nvidia granted major cloud providers like Amazon and Meta extended payment terms up to a year, driven by soaring global computational workloads.",
-    "last_updated": "2026-12-15"
+    "summary": "Enterprise adoption pressures mounted as autonomous AI agent swarms drove up data warehouse query costs, accelerating the pivot toward local analytics tools like DuckDB and semantic caching.",
+    "last_updated": "2026-12-16"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "The CBN unveiled the Federation Account OneView System targeting Q1 2027 digital fiscal reporting for all tiers of government, aligning monetary policy frameworks with real-time financial tracking.",
-    "last_updated": "2026-12-15"
+    "summary": "Fiscal and monetary management frameworks advanced as the Presidency modified Executive Order No. 17 to integrate the EFCC and police into virtual asset regulation ahead of Q1 2027 digital reporting.",
+    "last_updated": "2026-12-16"
   },
   {
     "name": "Public Health Crises in Nigeria",
     "status": "developing",
-    "summary": "Federal health insurance enrolment expansion targets and primary healthcare revitalization funds continued alongside sub-national health challenge management heading toward 2027.",
+    "summary": "Federal health insurance expansion targets and primary healthcare funding continued alongside sub-national health challenge management heading toward 2027.",
     "last_updated": "2026-12-14"
   },
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "escalating",
-    "summary": "Amid rapid data center construction across Africa, industry talent bottlenecks became more pronounced, heightening the urgency for engineering and infrastructure training programs ahead of 2027 localization deadlines.",
-    "last_updated": "2026-12-15"
+    "summary": "Industry talent bottlenecks remained pronounced amid data center expansions, increasing the urgency for localized engineering training programs and AI developer tooling ahead of 2027 localization deadlines.",
+    "last_updated": "2026-12-16"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
-    "status": "developing",
-    "summary": "Industry leaders advocated for localized AI integration models such as social finance, while corporate debt issuances like MEA Energy's N100bn commercial paper supported downstream trading liquidity.",
-    "last_updated": "2026-12-15"
+    "status": "escalating",
+    "summary": "Cross-border fintech infrastructure scaled rapidly as platforms like Grey and Flutterwave expanded international corridors, while S&P Global completed its strategic acquisition of Agusto & Co.",
+    "last_updated": "2026-12-16"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Media practitioners faced mounting physical hazards and pre-election friction alongside ongoing legal and legislative pushback against state control of journalism.",
-    "last_updated": "2026-12-14"
+    "summary": "Media practitioners continued facing pre-election friction and physical hazards amid intense partisan reporting surrounding foreign engagements and government policies.",
+    "last_updated": "2026-12-16"
   },
   {
     "name": "State Police Constitutional Reform (Nigeria)",
     "status": "escalating",
-    "summary": "Debates over state police gained powerful momentum as FCT Minister Nyesom Wike publicly endorsed decentralization, arguing that operational benefits outweigh risks of gubernatorial abuse.",
-    "last_updated": "2026-12-15"
+    "summary": "Debates over sub-national security architecture intensified following court rulings barring unauthorized armed outfits in the southwest, reinforcing the legal battleground around regional policing.",
+    "last_updated": "2026-12-16"
   }
 ]
