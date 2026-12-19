@@ -2,67 +2,79 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "Preparations for the January 2027 polls intensified further as the opposition formed a unity push, the NURTW issued an ultimatum to INEC over logistics MoUs, and controversies emerged regarding a massive fake voter registration scandal.",
-    "last_updated": "2026-12-18"
+    "summary": "With 28 days to the January 2027 polls, pre-election legal battles have intensified with hundreds of pending court cases, while high-profile allegations regarding asset declarations and campaign disputes add intense friction to the race.",
+    "last_updated": "2026-12-19"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Violence persisted in Plateau State with fresh attacks on farmers, while military operations expanded through initiatives like Operation Mountain Watch in Taraba State to curb banditry and communal clashes.",
-    "last_updated": "2026-12-18"
+    "summary": "Farmer-herder violence and humanitarian emergencies persist in Plateau and Yobe states, prompting stricter regional movement curbs like Borno's trailer restrictions while federal authorities pledge naval fleet modernization.",
+    "last_updated": "2026-12-19"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "Real-time agent evaluation frameworks and strict enterprise monitoring gained traction as developers tackled production reliability, safety, and scalability challenges for AI deployments.",
-    "last_updated": "2026-12-18"
+    "summary": "The rapid expansion of multi-billion-dollar state surveillance systems across Africa highlights a growing regulatory gap regarding biometric data protection and civil liberties amid absent legislative guardrails.",
+    "last_updated": "2026-12-19"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "Enterprises rushed to allocate substantial IT budgets for defense against sophisticated threats while critical healthcare software outages highlighted broader systemic vulnerabilities.",
-    "last_updated": "2026-12-18"
+    "summary": "Enterprise CISOs face acute exhaustion and an unprecedented wave of attacks driven by open-weight autonomous hacking tools and zero-day exploits, stretching incident response capacities to their absolute limits.",
+    "last_updated": "2026-12-19"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Tech giants released rapid multi-tier model updates like Gemini Helium alongside comprehensive enterprise guides and live multimodal video features, fueling intense competition and adoption pressures.",
-    "last_updated": "2026-12-18"
+    "summary": "Tech ecosystems continue to grapple with the deployment reliability, safety, and operational challenges of integrating advanced AI capabilities into production-grade enterprise software systems.",
+    "last_updated": "2026-12-19"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "Macroeconomic reforms continued to draw heavy private sector investments alongside sharp political critiques concerning fiscal transparency and delayed expenditure frameworks.",
-    "last_updated": "2026-12-18"
+    "summary": "The naira hovered near \u20a61,399/$ amid foreign exchange market volatility and a steep drawdown in gross external reserves, even as fixed-income retail investments like FGN Savings Bonds hit annual highs.",
+    "last_updated": "2026-12-19"
   },
   {
     "name": "Public Health Crises in Nigeria",
     "status": "developing",
-    "summary": "Federal health allocations via the BHCPF advanced toward primary healthcare expansion and specialized sickle cell anemia interventions under strict transparency mechanisms.",
-    "last_updated": "2026-12-18"
+    "summary": "Federal health allocations continue to target primary healthcare expansion and specialized medical interventions under ongoing administrative scrutiny.",
+    "last_updated": "2026-12-19"
   },
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "escalating",
-    "summary": "Massive telecommunication infrastructure investments and enterprise reliance on cloud platforms heightened the demand for localized engineering talent and advanced technical tooling.",
-    "last_updated": "2026-12-18"
+    "summary": "Heightened cybersecurity threats and enterprise digitalization have dramatically accelerated the demand for localized engineering talent skilled in secure backend architectures and cloud tooling.",
+    "last_updated": "2026-12-19"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "escalating",
-    "summary": "Cross-border corridors and major telecom players continued expanding physical and digital business infrastructure under evolving regulatory and market scrutiny.",
-    "last_updated": "2026-12-18"
+    "summary": "Top-tier fintechs like Moniepoint have accelerated physical regional expansions into secondary economic hubs like Kano and Abuja to solidify regulatory compliance and merchant engagement.",
+    "last_updated": "2026-12-19"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Media practitioners and political actors continued navigating heightened pre-election friction, security threats at rallies, and intense partisan reporting environments.",
-    "last_updated": "2026-12-18"
+    "summary": "Media practitioners continue navigating high-stakes partisan reporting and security friction as the election cycle enters its final month.",
+    "last_updated": "2026-12-19"
   },
   {
     "name": "State Police Constitutional Reform (Nigeria)",
     "status": "escalating",
-    "summary": "Legal challenges against unauthorized armed outfits intensified debates surrounding the devolution of policing powers and the formalization of sub-national security frameworks.",
-    "last_updated": "2026-12-18"
+    "summary": "Debates around sub-national security frameworks and police devolution remain central as state commands coordinate closely with INEC and federal security agencies ahead of the polls.",
+    "last_updated": "2026-12-19"
+  },
+  {
+    "name": "Sub-National Fiscal Sustainability and Budget Execution (Nigeria)",
+    "status": "escalating",
+    "summary": "Analyses reveal that many Nigerian states struggle with low capital budget execution rates and heavy reliance on commercial borrowing, posing severe fiscal execution hurdles for incoming administrations in 2027.",
+    "last_updated": "2026-12-19"
+  },
+  {
+    "name": "Power Sector Infrastructure and Grid Stability (Nigeria)",
+    "status": "escalating",
+    "summary": "Back-to-back total national grid collapses driven by transmission line trips and suspected interference have reignited urgent calls for decentralized state electricity markets.",
+    "last_updated": "2026-12-19"
   }
 ]
