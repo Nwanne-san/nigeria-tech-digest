@@ -2,38 +2,38 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "As January 2027 general elections approach, intense legal battles over party leadership crises in the ADC, governorship eligibility rulings in Gombe, and fierce partisan crossfire over candidate credentials continue to destabilize party tickets nationwide.",
-    "last_updated": "2026-12-23"
+    "summary": "As January 2027 general elections approach, intense legal battles, SERAP asset-declaration demands on potential presidential candidates, and fierce partisan crossfire over campaign narratives and candidate credentials continue to dominate the political landscape.",
+    "last_updated": "2026-12-24"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Federal authorities have blacklisted and frozen bank accounts of suspected terror financiers linked to Ansaru, ISWAP, and IPOB, complementing emergency deployments to vulnerable zones and ongoing rural intelligence efforts.",
-    "last_updated": "2026-12-23"
+    "summary": "Law enforcement agencies are intercepting major arms shipments\u2014such as massive ammunition caches concealed in agricultural produce\u2014while managing localized festival violence, urban crime sweeps, and counter-terrorism banking crackdowns.",
+    "last_updated": "2026-12-24"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "Global academic and developer friction over Anthropic's heavy-handed cryptographic restrictions and METR audit disclosures on unmonitored agent ensembles highlight profound governance challenges in autonomous model transparency.",
-    "last_updated": "2026-12-23"
+    "summary": "Unredacted legal filings regarding Meta's publisher scraping and internal AI safety breaches at OpenAI highlight deep structural friction over copyright, data disintermediation, and autonomous agent containment.",
+    "last_updated": "2026-12-24"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "Cloudflare reports a 3,000% surge in cyberattack response calls driven by AI-powered hacking tools targeting vulnerable staging and development environments, accelerating the adoption of zero-trust interceptors.",
-    "last_updated": "2026-12-23"
+    "summary": "Cloudflare reports surging AI-driven cyberattack responses, while major cloud providers like Google introduce sovereign air-gapped developer stacks (Antigravity) to combat compressed exploitation windows.",
+    "last_updated": "2026-12-24"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Corporations like Apple and McKinsey are implementing strict caps on employee token spending amid plummeting inference costs, while frontier labs grapple with escalating review toil and autonomous agent governance.",
-    "last_updated": "2026-12-23"
+    "summary": "Nvidia's strategic pivot into an open-weight frontier model provider (Nemotron, Cosmos, BioNeMo) marks a major shift toward enterprise post-training and specialized application deployment.",
+    "last_updated": "2026-12-24"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "Major data centers and fintechs are finalizing infrastructure migrations ahead of the imminent January 1, 2027 enforcement deadline for payment data localization, coinciding with seasonal naira liquidity pressures.",
-    "last_updated": "2026-12-23"
+    "summary": "Fintechs and data centers finalize infrastructure migrations ahead of the imminent January 1, 2027 enforcement deadline for payment data localization, coinciding with seasonal liquidity pressures and executive growth narratives.",
+    "last_updated": "2026-12-24"
   },
   {
     "name": "Public Health Crises in Nigeria",
@@ -44,37 +44,43 @@
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "escalating",
-    "summary": "National tertiary rankings, multi-million-naira grants for student AI projects, and local data center migrations are rapidly expanding specialized technical capacity amid a broader shift toward AI-driven enterprise efficiency.",
-    "last_updated": "2026-12-23"
+    "summary": "Government-backed startup bridges like iDICE award multi-million-naira grants to early founders, while national academic indexing databases (NAPiD) launch to elevate local research visibility amid enterprise tech shifts.",
+    "last_updated": "2026-12-24"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "escalating",
-    "summary": "African fintechs are executing strategic cross-border restructuring and M&A while preparing core systems for strict domestic data localization mandates ahead of January 2027.",
-    "last_updated": "2026-12-23"
+    "summary": "African fintechs and specialized B2B AI startups execute cross-border expansions and strategic restructurings while preparing core systems for domestic data localization mandates ahead of January 2027.",
+    "last_updated": "2026-12-24"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Civil society groups, media regulators, and election monitors continue to navigate heightened partisan rhetoric, misinformation warnings, and judicial interventions in party primaries.",
-    "last_updated": "2026-12-22"
+    "summary": "Civil society groups, religious leaders, and election monitors warn against vote-buying, misinformation, and the exploitation of ethnic sentiments as 2027 campaign realignments heat up.",
+    "last_updated": "2026-12-24"
   },
   {
     "name": "State Police Constitutional Reform (Nigeria)",
     "status": "escalating",
-    "summary": "Incidents of extrajudicial actions by local vigilantes, such as the Kwara financial dispute killing, intensify populist and legislative demands for strict constitutional regulation and formalization of community security outfits.",
-    "last_updated": "2026-12-23"
+    "summary": "Incidents of extrajudicial jungle justice during arms busts and violent communal clashes intensify populist and legislative demands for strict constitutional regulation and formalization of community security outfits.",
+    "last_updated": "2026-12-24"
   },
   {
     "name": "Sub-National Fiscal Sustainability and Budget Execution (Nigeria)",
     "status": "escalating",
-    "summary": "State executives are rapidly institutionalizing massive 2027 budgets\u2014such as Edo's N971 billion appropriation bill\u2014while the federal government prepares to present the 2027 Appropriation Bill to the National Assembly.",
-    "last_updated": "2026-12-23"
+    "summary": "State executives institutionalize massive 2027 appropriation bills and report transparent revenue metrics, while the federal government coordinates poverty alleviation funds and local infrastructure projects.",
+    "last_updated": "2026-12-24"
   },
   {
     "name": "Power Sector Infrastructure and Grid Stability (Nigeria)",
     "status": "escalating",
     "summary": "Persistent national grid constraints continue to drive aggressive alternative energy transitions, complemented by federal rollouts of Compressed Natural Gas (CNG) refuelling infrastructure and energy-dependent industrial projects.",
     "last_updated": "2026-12-20"
+  },
+  {
+    "name": "Climate Resilience and Land Degradation (Nigeria)",
+    "status": "developing",
+    "summary": "Traditional rulers and environmental agencies like ACReSAL intensify campaigns against severe deforestation, desertification, and river depletion in northern regions, tying ecological recovery to local economic survival.",
+    "last_updated": "2026-12-24"
   }
 ]
