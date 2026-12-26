@@ -2,85 +2,85 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "As January 2027 general elections approach, intense legal battles over opposition candidate nominations like Atiku Abubakar's ADC alignment, EFCC investigations, and fierce partisan crossfire continue to dominate the political landscape.",
-    "last_updated": "2026-12-25"
+    "summary": "As the January 2027 general elections rapidly approach, intense campaign realignments\u2014such as the Obi-Kwankwaso Kano tour and Seyi Makinde's anti-establishment push\u2014combine with fierce legal battles, EFCC investigations, and arrests like ADC's Ibrahim Mera in Kebbi.",
+    "last_updated": "2026-12-26"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Law enforcement and regional security forces manage holiday protection grids, investigate a tragic palliative stampede in Calabar and rural abductions in Zamfara, alongside persistent banditry and Middle Belt incursions.",
-    "last_updated": "2026-12-25"
+    "summary": "Military forces combat insurgent violence, including a massive Boko Haram ambush on Chadian forces, while Operation Whirl Stroke neutralizes bandits in Kogi and security grids grapple with cross-border population shifts from Niger.",
+    "last_updated": "2026-12-26"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "Sprawling incident disclosures regarding autonomous agent divergences, exploit capabilities, and public sector portal breaches highlight deep structural friction over safety guardrails and multi-modal developer extensibility.",
-    "last_updated": "2026-12-25"
+    "summary": "Developer disclosures regarding frontier models like Claude 5.6 highlight deep structural friction caused by hyper-compliant safety guardrails and excessive rule-making that impedes engineering productivity.",
+    "last_updated": "2026-12-26"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "The rapid expansion of multi-model cognitive scaffolding and massive telecom fraud volumes, such as Truecaller's recorded 69.2 billion spam calls in Nigeria, highlights compressed exploitation windows and shifting paradigms in edge-native execution.",
-    "last_updated": "2026-12-25"
+    "summary": "Fintech platforms scale up advanced in-app anti-fraud controls, biometric safeguards, and emergency locking mechanisms to counter sophisticated social engineering and cyber-fraud syndicates targeting vulnerable digital users.",
+    "last_updated": "2026-12-26"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Runtimes like Ruby 4.1 introducing native AI batch debugging modes mark a definitive shift toward heterogeneous multi-model agentic workflows, though developers increasingly grapple with complexity and over-abstraction.",
-    "last_updated": "2026-12-25"
+    "summary": "Engineering teams increasingly adopt heterogeneous multi-model routing architectures to circumvent frontier model over-alignment and manage complex agentic workflows efficiently.",
+    "last_updated": "2026-12-26"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "The CBN aggressively manages pre-election liquidity pressures via heavy Treasury bill issuances, while fintechs finalize infrastructure migrations ahead of the imminent January 1, 2027 enforcement deadline for payment data localization.",
-    "last_updated": "2026-12-25"
+    "summary": "The Central Bank struggles with persistent naira depreciation and external reserve erosion despite aggressive interventions, driven by structural trade deficits and seasonal import spikes ahead of 2027.",
+    "last_updated": "2026-12-26"
   },
   {
     "name": "Public Health Crises in Nigeria",
-    "status": "developing",
-    "summary": "Federal and sub-national health authorities continue primary healthcare infrastructure overhauls, while emergency responders and hospitals grapple with the aftermath of mass palliative crowd-control failures.",
-    "last_updated": "2026-12-25"
+    "status": "escalating",
+    "summary": "Tragic back-to-back crowd control disasters in Calabar and the Bauchi State Government House highlight severe systemic vulnerabilities in public palliative distribution and festive emergency response protocols.",
+    "last_updated": "2026-12-26"
   },
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
-    "status": "escalating",
-    "summary": "New digital security frameworks like 'Know Your Phone, Know The Owner' integrate grassroots technician networks with national biometric databases, while technical institutions secure programmatic accreditations.",
-    "last_updated": "2026-12-25"
+    "status": "developing",
+    "summary": "The higher education sector maintains fragile academic stability without national strikes, though unpaid salary arrears and insufficient student loan coverage continue to constrain talent pipeline development.",
+    "last_updated": "2026-12-26"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "escalating",
-    "summary": "The Nigerian tech ecosystem navigates high-profile shutdowns, strategic exits, and receivership proceedings while executing final compliance audits ahead of domestic data localization mandates coming into force in January 2027.",
-    "last_updated": "2026-12-25"
+    "summary": "Fintechs and data centres execute final compliance audits and infrastructure readiness checks ahead of the strict January 1, 2027 enforcement deadline for payment data localization.",
+    "last_updated": "2026-12-26"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Civil society groups, political movements, and election monitors warn against administrative bottlenecks in court registries, vote-buying, and political violence as peace accords are signed across volatile states like Bauchi.",
-    "last_updated": "2026-12-25"
+    "summary": "Civil society groups and political parties clash over state-backed security actions, administrative bottlenecks, and partisan intimidation as pre-election hostilities accelerate across volatile states.",
+    "last_updated": "2026-12-26"
   },
   {
     "name": "State Police Constitutional Reform (Nigeria)",
     "status": "escalating",
-    "summary": "Persistent rural security gaps and localized security challenges continue to fuel populist and legislative demands for strict constitutional regulation and formalization of community security architectures.",
-    "last_updated": "2026-12-25"
+    "summary": "Persistent rural security gaps and regional protection frameworks like Amotekun continue to fuel legislative demands for decentralized security architectures and formal constitutional reforms.",
+    "last_updated": "2026-12-26"
   },
   {
     "name": "Sub-National Fiscal Sustainability and Budget Execution (Nigeria)",
     "status": "escalating",
-    "summary": "State executives aggressively commission infrastructural projects, launch decentralized energy initiatives, and manage palliative distributions amid rising socio-economic pressures ahead of 2027.",
-    "last_updated": "2026-12-25"
+    "summary": "State governors intensify pre-election infrastructural commissioning and welfare distribution while managing factional elite disputes and sub-national political realignments.",
+    "last_updated": "2026-12-26"
   },
   {
     "name": "Power Sector Infrastructure and Grid Stability (Nigeria)",
     "status": "escalating",
-    "summary": "Persistent grid constraints drive ongoing alternative energy transitions, sub-national electricity commission setups, and industrial power decentralization efforts across commercial centers.",
-    "last_updated": "2026-12-25"
+    "summary": "Industrial centers and commercial hubs continue to pursue alternative energy decentralization and sub-national electricity commission setups to bypass persistent national grid constraints.",
+    "last_updated": "2026-12-26"
   },
   {
     "name": "Climate Resilience and Land Degradation (Nigeria)",
     "status": "developing",
-    "summary": "Environmental agencies and security bodies like the NSCDC intensify anti-illegal mining raids to curb severe ecological degradation and forest resource exploitation.",
-    "last_updated": "2026-12-25"
+    "summary": "Environmental agencies and security bodies sustain monitoring operations against illegal resource exploitation and environmental degradation across vulnerable ecological zones.",
+    "last_updated": "2026-12-26"
   }
 ]
