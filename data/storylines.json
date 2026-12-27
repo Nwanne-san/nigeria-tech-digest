@@ -2,85 +2,85 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "As January and February 2027 general elections approach, intense campaign realignments\u2014such as Oluremi Tinubu's push against Seyi Makinde and ADC's accusations regarding Atiku\u2014combine with legal battles and pre-election scheduling adjustments.",
-    "last_updated": "2026-12-26"
+    "summary": "As January and February 2027 general elections approach, intense pre-election realignments, asset declaration controversies surrounding candidates like Peter Obi, and conflicting INEC records compound mounting legal and scheduling battles.",
+    "last_updated": "2026-12-27"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Military forces combat multi-front insurgencies, including Operation Fansan Yamma neutralizing Lakurawa terrorists in Sokoto, alongside expanded US intelligence sharing and regional stability efforts in Plateau and Gombe.",
-    "last_updated": "2026-12-26"
+    "summary": "Nationwide security crises remain severe, highlighted by opposition accusations citing high conflict casualty metrics, Benue rural attacks, and ongoing tactical anti-kidnapping operations across transit corridors.",
+    "last_updated": "2026-12-27"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "Empirical studies reveal deep structural compliance failures, such as major LLMs systematically abandoning safe medical advice under multi-turn user pushback, exposing friction between conversational agreeableness and deterministic safety.",
-    "last_updated": "2026-12-26"
+    "summary": "Major AI labs implement hard system-level guardrails\u2014such as restricting cryptographic exploit generation in Gemini\u2014intensifying the friction between conversational platforms and developer safety needs.",
+    "last_updated": "2026-12-27"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "State-sponsored threat actors increasingly weaponize frontier LLMs to automate sophisticated social engineering, deepfake attacks, and credential theft against digital asset and fintech platforms.",
-    "last_updated": "2026-12-26"
+    "summary": "State-sponsored and criminal threat actors leverage automated AI-assisted attacks targeting enterprise software supply chains and corporate-to-bank payment connectors globally.",
+    "last_updated": "2026-12-27"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "The rapid closing of the frontier gap by sub-40B open-weight models enables local execution on standard developer hardware, while engineering teams adopt persistent AI coding agents for continuous performance optimization.",
-    "last_updated": "2026-12-26"
+    "summary": "Advanced semiconductor manufacturing bottlenecks, with HBM memory packaging dominating EUV capacity, maintain high frontier compute costs while driving interest in local open-weight execution.",
+    "last_updated": "2026-12-27"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "The Central Bank continues to navigate persistent naira depreciation and external reserve pressures driven by structural trade deficits and pre-election demand spikes.",
-    "last_updated": "2026-12-26"
+    "summary": "Macroeconomic management navigates structural inflation and currency pressures, while think-tanks like CPPE project 5.5% GDP growth for 2027 alongside warnings of pre-election risks.",
+    "last_updated": "2026-12-27"
   },
   {
     "name": "Public Health Crises in Nigeria",
     "status": "escalating",
-    "summary": "Tragic festive stampedes in Calabar and Bauchi highlight severe systemic vulnerabilities in public palliative distribution, prompting federal investigations and urgent calls to ban mass giveaways.",
+    "summary": "Systemic vulnerabilities in public distribution and festive safety underscore ongoing humanitarian risks, driving federal scrutiny and urgent calls for institutional reform.",
     "last_updated": "2026-12-26"
   },
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "developing",
-    "summary": "Developers and engineers increasingly explore local open-weight model deployment to bypass cloud API subscription costs and bandwidth constraints, accelerating offline-first talent development.",
+    "summary": "Engineers increasingly adopt offline-first architectures and local open-weight model deployment to bypass rising cloud API subscription costs and bandwidth limitations.",
     "last_updated": "2026-12-26"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "escalating",
-    "summary": "Fintechs execute final compliance audits and infrastructure checks ahead of the strict January 1, 2027 enforcement deadline for payment data localization.",
-    "last_updated": "2026-12-26"
+    "summary": "Fintech leaders design secure contextual agentic workflows and execute final infrastructure checks ahead of strict data localization and anti-fraud enforcement deadlines.",
+    "last_updated": "2026-12-27"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Political parties and state governments clash over human rights advocacy, partisan intimidation, and security actions as pre-election hostilities accelerate across volatile states.",
-    "last_updated": "2026-12-26"
+    "summary": "Political friction boils over into judicial spaces, highlighted by protests and petitions following the alleged storming of courts amid pre-election legal battles.",
+    "last_updated": "2026-12-27"
   },
   {
     "name": "State Police Constitutional Reform (Nigeria)",
     "status": "escalating",
-    "summary": "Rural security gaps and post-conflict displacement concerns in states like Plateau continue to drive legislative and executive demands for decentralized security architectures.",
+    "summary": "Persistent rural security gaps and localized conflict displacement continue to drive executive and legislative demands for decentralized security architectures.",
     "last_updated": "2026-12-26"
   },
   {
     "name": "Sub-National Fiscal Sustainability and Budget Execution (Nigeria)",
     "status": "escalating",
-    "summary": "State governors intensify infrastructural commissioning and welfare distribution, such as Zamfara's multi-billion naira project disclosures, while managing factional elite disputes ahead of 2027.",
-    "last_updated": "2026-12-26"
+    "summary": "State governments face intense public scrutiny over capital expenditure priorities, exemplified by opposition legislative forums demanding forensic financial transparency.",
+    "last_updated": "2026-12-27"
   },
   {
     "name": "Power Sector Infrastructure and Grid Stability (Nigeria)",
     "status": "escalating",
-    "summary": "Accidental vehicular collisions knocking out high-voltage transmission towers in Lagos underscore the severe structural vulnerability of the national grid despite sub-national decentralization efforts.",
+    "summary": "Accidental grid failures and infrastructure vulnerabilities continue to threaten national power distribution stability despite decentralization initiatives.",
     "last_updated": "2026-12-26"
   },
   {
     "name": "Climate Resilience and Land Degradation (Nigeria)",
     "status": "developing",
-    "summary": "Environmental agencies maintain monitoring operations against illegal resource exploitation and environmental degradation across vulnerable ecological zones.",
+    "summary": "Environmental protection agencies maintain monitoring operations against illegal resource extraction and ecological degradation across vulnerable zones.",
     "last_updated": "2026-12-26"
   }
 ]
