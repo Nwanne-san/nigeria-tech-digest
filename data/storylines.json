@@ -2,85 +2,85 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "As January and February 2027 general elections approach, intense pre-election realignments, asset declaration controversies surrounding candidates like Peter Obi, and conflicting INEC records compound mounting legal and scheduling battles.",
-    "last_updated": "2026-12-27"
+    "summary": "As January and February 2027 general elections rapidly approach, intense pre-election realignments, APC gubernatorial strategy meetings in Imo, opposition entry hurdles in Kaduna, and Festus Keyamo's INEC interventions regarding ADC ticket ambiguities drive high-stakes legal and scheduling battles.",
+    "last_updated": "2026-12-28"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Nationwide security crises remain severe, highlighted by opposition accusations citing high conflict casualty metrics, Benue rural attacks, and ongoing tactical anti-kidnapping operations across transit corridors.",
-    "last_updated": "2026-12-27"
+    "summary": "Regional security crises remain severe, underscored by a devastating Boko Haram ambush killing 56 Chadian soldiers in Lake Chad, expired military clearances threatening North-East humanitarian aid, and Governor Zulum's push to reopen the Damboa-Biu road.",
+    "last_updated": "2026-12-28"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "Major AI labs implement hard system-level guardrails\u2014such as restricting cryptographic exploit generation in Gemini\u2014intensifying the friction between conversational platforms and developer safety needs.",
-    "last_updated": "2026-12-27"
+    "summary": "President Trump allows the Export Controls Modernization Act of 2026 to become law, mandating cryptographic chip location-tracking, while major AI labs and platforms grapple with zero-day vulnerabilities in agentic systems like Meta's Muse.",
+    "last_updated": "2026-12-28"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "State-sponsored and criminal threat actors leverage automated AI-assisted attacks targeting enterprise software supply chains and corporate-to-bank payment connectors globally.",
-    "last_updated": "2026-12-27"
+    "summary": "State-sponsored and criminal threat actors leverage automated AI-assisted exploits and agentic code injection vectors, forcing enterprise adoption of Model Context Protocol (MCP) security gateways and decoupled security data layers.",
+    "last_updated": "2026-12-28"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Advanced semiconductor manufacturing bottlenecks, with HBM memory packaging dominating EUV capacity, maintain high frontier compute costs while driving interest in local open-weight execution.",
-    "last_updated": "2026-12-27"
+    "summary": "Autonomous agent workflows and coding assistants hyper-accelerate software development, rendering traditional human code review obsolete and driving enterprise investments toward efficient security data pipelines and offline open-weight execution.",
+    "last_updated": "2026-12-28"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "Macroeconomic management navigates structural inflation and currency pressures, while think-tanks like CPPE project 5.5% GDP growth for 2027 alongside warnings of pre-election risks.",
-    "last_updated": "2026-12-27"
+    "summary": "Macroeconomic management navigates structural inflation while financial institutions prepare for strict enforcement deadlines, exemplified by 15 data center providers declaring operational readiness for the CBN's payment data localisation mandate.",
+    "last_updated": "2026-12-28"
   },
   {
     "name": "Public Health Crises in Nigeria",
     "status": "escalating",
-    "summary": "Systemic vulnerabilities in public distribution and festive safety underscore ongoing humanitarian risks, driving federal scrutiny and urgent calls for institutional reform.",
-    "last_updated": "2026-12-26"
+    "summary": "Systemic humanitarian risks in northern rural communities meet targeted administrative interventions, such as Jigawa State's new specialized free kidney disease treatment program launched in partnership with NITDA leadership.",
+    "last_updated": "2026-12-28"
   },
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "developing",
-    "summary": "Engineers increasingly adopt offline-first architectures and local open-weight model deployment to bypass rising cloud API subscription costs and bandwidth limitations.",
-    "last_updated": "2026-12-26"
+    "summary": "Engineers increasingly adopt offline-first architectures, local open-weight model deployment, and domestic cloud infrastructure to bypass rising cloud API subscription costs and upcoming data localization rules.",
+    "last_updated": "2026-12-28"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "escalating",
-    "summary": "Fintech leaders design secure contextual agentic workflows and execute final infrastructure checks ahead of strict data localization and anti-fraud enforcement deadlines.",
-    "last_updated": "2026-12-27"
+    "summary": "Nigerian data center coalitions finalize infrastructure readiness ahead of the strict January 1, 2027 CBN payment data localization deadline, shifting enterprise architectures permanently inward.",
+    "last_updated": "2026-12-28"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Political friction boils over into judicial spaces, highlighted by protests and petitions following the alleged storming of courts amid pre-election legal battles.",
-    "last_updated": "2026-12-27"
+    "summary": "Political friction boils over into administrative spaces, with opposition campaigns facing venue restrictions and heavy security blankets during nationwide pre-election rallies.",
+    "last_updated": "2026-12-28"
   },
   {
     "name": "State Police Constitutional Reform (Nigeria)",
     "status": "escalating",
-    "summary": "Persistent rural security gaps and localized conflict displacement continue to drive executive and legislative demands for decentralized security architectures.",
-    "last_updated": "2026-12-26"
+    "summary": "Senate President Godswill Akpabio's endorsement of state police at Zamfara campaign rallies reinforces legislative-executive alignment to decentralize law enforcement against banditry and kidnapping.",
+    "last_updated": "2026-12-28"
   },
   {
     "name": "Sub-National Fiscal Sustainability and Budget Execution (Nigeria)",
     "status": "escalating",
-    "summary": "State governments face intense public scrutiny over capital expenditure priorities, exemplified by opposition legislative forums demanding forensic financial transparency.",
-    "last_updated": "2026-12-27"
+    "summary": "State governments face intense public scrutiny over capital expenditure priorities, while initiatives like Sokoto's proposed anti-informant laws highlight sub-national security and administrative adjustments.",
+    "last_updated": "2026-12-28"
   },
   {
     "name": "Power Sector Infrastructure and Grid Stability (Nigeria)",
     "status": "escalating",
-    "summary": "Accidental grid failures and infrastructure vulnerabilities continue to threaten national power distribution stability despite decentralization initiatives.",
+    "summary": "Accidental grid failures and infrastructure vulnerabilities continue to threaten national power distribution stability despite ongoing decentralization and regulatory oversight efforts.",
     "last_updated": "2026-12-26"
   },
   {
     "name": "Climate Resilience and Land Degradation (Nigeria)",
     "status": "developing",
-    "summary": "Environmental protection agencies maintain monitoring operations against illegal resource extraction and ecological degradation across vulnerable zones.",
+    "summary": "Environmental protection agencies maintain monitoring operations against illegal resource extraction and ecological degradation across vulnerable ecological zones.",
     "last_updated": "2026-12-26"
   }
 ]
