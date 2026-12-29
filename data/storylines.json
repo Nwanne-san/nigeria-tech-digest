@@ -2,38 +2,38 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "As January and February 2027 general elections rapidly approach, intense pre-election realignments, APC gubernatorial strategy meetings in Imo, opposition entry hurdles in Kaduna, and Festus Keyamo's INEC interventions regarding ADC ticket ambiguities drive high-stakes legal and scheduling battles.",
-    "last_updated": "2026-12-28"
+    "summary": "As January and February 2027 general elections approach, INEC Chairman Joash Amupitan's suspension of 19 staff over voter registration irregularities and his vow to resist political pressure drive high-stakes administrative, legal, and scheduling battles.",
+    "last_updated": "2026-12-29"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Regional security crises remain severe, underscored by a devastating Boko Haram ambush killing 56 Chadian soldiers in Lake Chad, expired military clearances threatening North-East humanitarian aid, and Governor Zulum's push to reopen the Damboa-Biu road.",
-    "last_updated": "2026-12-28"
+    "summary": "Regional security crises persist alongside new sub-national hardening measures, highlighted by Sokoto's anti-informant bill, deadly rural bandit raids in Goronyo, and ongoing federal counter-insurgency operations like Operation Fansan Yamma.",
+    "last_updated": "2026-12-29"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "President Trump allows the Export Controls Modernization Act of 2026 to become law, mandating cryptographic chip location-tracking, while major AI labs and platforms grapple with zero-day vulnerabilities in agentic systems like Meta's Muse.",
-    "last_updated": "2026-12-28"
+    "summary": "President Trump allows the Export Controls Modernization Act of 2026 to become law, mandating cryptographic chip location-tracking, while frontier AI labs and platforms grapple with zero-day vulnerabilities and rapid shifts in enterprise agentic deployment.",
+    "last_updated": "2026-12-29"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "State-sponsored and criminal threat actors leverage automated AI-assisted exploits and agentic code injection vectors, forcing enterprise adoption of Model Context Protocol (MCP) security gateways and decoupled security data layers.",
-    "last_updated": "2026-12-28"
+    "summary": "AI-assisted code generation and automated exploit vectors double global vulnerability counts in 2026, forcing enterprise adoption of Model Context Protocol (MCP) security gateways, automated static analysis, and secure CI/CD linting guards.",
+    "last_updated": "2026-12-29"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Autonomous agent workflows and coding assistants hyper-accelerate software development, rendering traditional human code review obsolete and driving enterprise investments toward efficient security data pipelines and offline open-weight execution.",
-    "last_updated": "2026-12-28"
+    "summary": "Autonomous coding agents and vertical AI applications hyper-accelerate software development, driving startup survival strategies toward specialized workflow integrations and compliance governance rather than generic base model competition.",
+    "last_updated": "2026-12-29"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "Macroeconomic management navigates structural inflation while financial institutions prepare for strict enforcement deadlines, exemplified by 15 data center providers declaring operational readiness for the CBN's payment data localisation mandate.",
-    "last_updated": "2026-12-28"
+    "summary": "Macroeconomic management navigates moderating inflation and robust GDP growth while financial institutions hit operational readiness deadlines, highlighted by 15 data center providers forming a coalition ahead of the CBN payment data localization mandate.",
+    "last_updated": "2026-12-29"
   },
   {
     "name": "Public Health Crises in Nigeria",
@@ -44,32 +44,32 @@
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "developing",
-    "summary": "Engineers increasingly adopt offline-first architectures, local open-weight model deployment, and domestic cloud infrastructure to bypass rising cloud API subscription costs and upcoming data localization rules.",
+    "summary": "Engineers increasingly adopt offline-first architectures, local open-weight model deployment, and domestic cloud infrastructure to bypass rising cloud API subscription costs and strict upcoming data localization rules.",
     "last_updated": "2026-12-28"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "escalating",
-    "summary": "Nigerian data center coalitions finalize infrastructure readiness ahead of the strict January 1, 2027 CBN payment data localization deadline, shifting enterprise architectures permanently inward.",
-    "last_updated": "2026-12-28"
+    "summary": "The newly formed Nigeria Digital Infrastructure Coalition unifies 15 leading data center providers to ensure seamless enterprise migration ahead of the strict January 1, 2027 CBN payment data localization deadline.",
+    "last_updated": "2026-12-29"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Political friction boils over into administrative spaces, with opposition campaigns facing venue restrictions and heavy security blankets during nationwide pre-election rallies.",
-    "last_updated": "2026-12-28"
+    "summary": "Political friction boils over into administrative spaces, with opposition campaigns facing venue restrictions and traditional rulers issuing rapid clarifications regarding political endorsements during nationwide pre-election rallies.",
+    "last_updated": "2026-12-29"
   },
   {
     "name": "State Police Constitutional Reform (Nigeria)",
     "status": "escalating",
-    "summary": "Senate President Godswill Akpabio's endorsement of state police at Zamfara campaign rallies reinforces legislative-executive alignment to decentralize law enforcement against banditry and kidnapping.",
-    "last_updated": "2026-12-28"
+    "summary": "Federal campaigning and legislative-executive alignment reinforce the push to decentralize law enforcement and establish specialized guards to counter rural banditry and kidnapping across northern agricultural corridors.",
+    "last_updated": "2026-12-29"
   },
   {
     "name": "Sub-National Fiscal Sustainability and Budget Execution (Nigeria)",
     "status": "escalating",
-    "summary": "State governments face intense public scrutiny over capital expenditure priorities, while initiatives like Sokoto's proposed anti-informant laws highlight sub-national security and administrative adjustments.",
-    "last_updated": "2026-12-28"
+    "summary": "Increased federal allocations enable sub-national governments to clear legacy pension backlogs and fund infrastructure projects, while states balance capital expenditure priorities against escalating security demands.",
+    "last_updated": "2026-12-29"
   },
   {
     "name": "Power Sector Infrastructure and Grid Stability (Nigeria)",
