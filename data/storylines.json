@@ -2,85 +2,73 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "As January and February 2027 general elections approach, President Tinubu swears in new INEC commissioners and vows polls will not shift, while INEC Chairman Joash Amupitan battles administrative corruption and opposition pressure.",
-    "last_updated": "2026-12-29"
+    "summary": "As January and February 2027 general elections approach, INEC extends PVC collection to January 7 while facing intense opposition pressure, intra-party leadership crises in the ADC and SDP, and logistical pre-election friction.",
+    "last_updated": "2026-12-30"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Regional security crises persist alongside federal counter-insurgency operations like Operation Fansan Yamma, highlighted by President Tinubu condemning the deadly Zamfara bandit raid and police foiling highway kidnappings in Katsina.",
-    "last_updated": "2026-12-29"
+    "summary": "Regional security crises persist as deadly armed herdsman massacres strike Benue and military counter-insurgency operations like Operation Fansan Yamma execute pre-holiday rescue surges across northern highways.",
+    "last_updated": "2026-12-30"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "Google discloses the theft of core Gemini AI model source code in an extraordinary cyber breach, coinciding with strict export controls, zero-day vulnerabilities, and rising concerns over enterprise agentic security.",
-    "last_updated": "2026-12-29"
+    "summary": "Google faces an FBI criminal investigation following the theft of core Gemini AI model source code in an extraordinary holiday cyber breach, coinciding with strict export controls and mounting enterprise security fears.",
+    "last_updated": "2026-12-30"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "Autonomous AI threat agents generating thousands of exploit scripts force enterprise adoption of Model Context Protocol (MCP) security gateways, granular API permissions like OpenCode 2.7, and hardened CI/CD pipelines.",
-    "last_updated": "2026-12-29"
+    "summary": "The aftermath of a volatile year featuring autonomous AI threat agents and multi-lab security breaches forces enterprise adoption of Model Context Protocol (MCP) security gateways and hardened zero-trust CI/CD pipelines.",
+    "last_updated": "2026-12-30"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Rapid software acceleration via coding agents drives startup survival strategies toward specialized workflow integrations, strict API governance, and performance optimizations like Vercel's event-loop patches.",
-    "last_updated": "2026-12-29"
+    "summary": "DeepSeek training frontier models on Huawei chips signals a major hardware decoupling, while neocloud financing crunches force startups toward specialized local open-weight model deployments and cost-optimized architectures.",
+    "last_updated": "2026-12-30"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "Macroeconomic management navigates the 2027 fiscal framework proposing a \u20a669.38 trillion budget while financial institutions hit operational readiness deadlines ahead of payment data localization mandates.",
-    "last_updated": "2026-12-29"
+    "summary": "Macroeconomic management navigates the N69.38 trillion 2027 budget framework alongside optimistic CBN projections of 5.13% growth and inflation moderation, balanced against intense election-year fiscal expansion.",
+    "last_updated": "2026-12-30"
   },
   {
     "name": "Public Health Crises in Nigeria",
     "status": "escalating",
-    "summary": "Systemic humanitarian risks in northern rural communities meet targeted administrative interventions, alongside rising parliamentary scrutiny over deadly crowd control stampedes during relief distributions.",
-    "last_updated": "2026-12-29"
+    "summary": "President Tinubu pledges excise tax revenues from alcohol, tobacco, and sugary drinks to the Basic Health Care Provision Fund as sub-national governments roll out expansive 2027 health plans.",
+    "last_updated": "2026-12-30"
   },
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "developing",
-    "summary": "Engineers increasingly adopt offline-first architectures, local open-weight model deployment, and domestic cloud infrastructure to bypass rising cloud API subscription costs and strict upcoming data localization rules.",
-    "last_updated": "2026-12-28"
+    "summary": "Engineers increasingly adopt offline-first architectures, local open-weight model deployment, and domestic infrastructure to bypass rising cloud API costs and stringent local regulatory mandates.",
+    "last_updated": "2026-12-30"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "escalating",
-    "summary": "The Nigeria Digital Infrastructure Coalition unifies data center providers to ensure seamless enterprise migration ahead of the strict January 1, 2027 CBN payment data localization deadline amid heightened cybersecurity warnings.",
-    "last_updated": "2026-12-29"
+    "summary": "Immediate enforcement of the CBN payment data localization mandate triggers severe financial friction and soaring rack costs in Lagos data centers while numerous fintechs scramble to complete migration.",
+    "last_updated": "2026-12-30"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Political friction boils over into administrative spaces, highlighted by violent clashes at ADC rallies in Kano, opposition campaign restrictions, and intra-party demands for political officers to deliver election wards.",
-    "last_updated": "2026-12-29"
+    "summary": "Pre-election political friction boils over into urban spaces, highlighted by the arrest of dozens of billboard vandals in Kaduna and intense opposition rallies criticizing federal security failures.",
+    "last_updated": "2026-12-30"
   },
   {
     "name": "State Police Constitutional Reform (Nigeria)",
     "status": "escalating",
-    "summary": "Federal campaigning and legislative momentum reinforce the push to decentralize law enforcement and establish specialized security structures to counter rural banditry and kidnapping corridors.",
-    "last_updated": "2026-12-29"
+    "summary": "Traditional leaders like the Gbong Gwon Jos reject simplistic communal clash narratives, reinforcing legislative and regional momentum for decentralized state policing to combat rural terror.",
+    "last_updated": "2026-12-30"
   },
   {
     "name": "Sub-National Fiscal Sustainability and Budget Execution (Nigeria)",
     "status": "escalating",
-    "summary": "Increased federal allocations and massive sub-national budgets\u2014such as Kano's upwardly revised N1.226 trillion 2027 appropriation\u2014balance capital expenditure priorities against escalating security and infrastructure demands.",
-    "last_updated": "2026-12-29"
-  },
-  {
-    "name": "Power Sector Infrastructure and Grid Stability (Nigeria)",
-    "status": "escalating",
-    "summary": "Accidental grid failures and infrastructure vulnerabilities continue to threaten national power distribution stability despite ongoing decentralization and regulatory oversight efforts.",
-    "last_updated": "2026-12-26"
-  },
-  {
-    "name": "Climate Resilience and Land Degradation (Nigeria)",
-    "status": "developing",
-    "summary": "Environmental protection agencies maintain monitoring operations against illegal resource extraction and ecological degradation across vulnerable ecological zones.",
-    "last_updated": "2026-12-26"
+    "summary": "State assemblies pass massive 2027 appropriation bills\u2014such as Nasarawa's N592.9bn and Ondo's upwardly revised N989.49bn budgets\u2014balancing capital expenditure against escalating security and electoral demands.",
+    "last_updated": "2026-12-30"
   }
 ]
