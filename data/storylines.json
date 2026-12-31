@@ -2,38 +2,38 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "As January and February 2027 general elections approach, intense intra-party leadership crises in the ADC and SDP test INEC's administrative neutrality amid pre-election logistical friction.",
-    "last_updated": "2026-12-30"
+    "summary": "As January and February 2027 general elections approach, intense intra-party leadership crises in the ADC and SDP, high-profile cross-party endorsements, and strategic REC redeployments by INEC test administrative neutrality amid pre-election logistical friction.",
+    "last_updated": "2026-12-31"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Regional security crises persist as deadly rural raids strike Sokoto and Benue, while military and police operations execute tactical rescues and counter-insurgency surges across northern corridors.",
-    "last_updated": "2026-12-30"
+    "summary": "Regional security crises persist as deadly nocturnal raids strike Otukpo in Benue State, while military operations report massive annual neutralizations and rescue tallies alongside border influx pressures from the Sahel.",
+    "last_updated": "2026-12-31"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "Global tension over AI research restrictions and code security intensifies, highlighted by viral developer pushback against restrictive lab licenses and enterprise security scrutiny.",
-    "last_updated": "2026-12-30"
+    "summary": "Global tension over AI energy consumption and code security intensifies, highlighted by massive data center 'shadow grid' fossil and nuclear power acquisitions and environmental regulatory pushback.",
+    "last_updated": "2026-12-31"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "Critical vulnerabilities in AI agent tooling\u2014such as unauthenticated Model Context Protocol server bindings\u2014force enterprises to rapidly adopt hardened zero-trust CI/CD pipelines.",
-    "last_updated": "2026-12-30"
+    "summary": "Critical vulnerabilities in AI agent tooling and automated system bindings continue to force enterprises to rapidly adopt hardened zero-trust CI/CD pipelines and API-level audit trails.",
+    "last_updated": "2026-12-31"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Open-weight models surging past proprietary APIs accelerate local-first inference architectures, pushing developers toward cost-optimized edge deployments and offline-capable runtimes.",
-    "last_updated": "2026-12-30"
+    "summary": "Venture capital surging into AI-focused African startups alongside grassroots everyday automation workflows accelerate local-first inference architectures and productivity software adoption among SMEs.",
+    "last_updated": "2026-12-31"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "Macroeconomic management balances the N69.38 trillion 2027 budget framework and manufacturing restructuring against intense pre-election fiscal expansion and inflation pressures.",
-    "last_updated": "2026-12-30"
+    "summary": "Macroeconomic management balances the N69.38 trillion 2027 budget framework and soaring debt service allocations against aggressive CBN lending automation and non-bank forex dealer capitalization mandates.",
+    "last_updated": "2026-12-31"
   },
   {
     "name": "Public Health Crises in Nigeria",
@@ -44,31 +44,31 @@
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "developing",
-    "summary": "Engineers increasingly adopt local open-weight model deployment, WebAssembly audio runtimes, and domestic infrastructure to bypass rising cloud API costs and stringent regulatory mandates.",
-    "last_updated": "2026-12-30"
+    "summary": "Engineers increasingly adopt local open-weight model deployment, automated workflow tools, and domestic infrastructure to bypass rising cloud API costs and stringent regulatory mandates.",
+    "last_updated": "2026-12-31"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "escalating",
-    "summary": "Immediate enforcement of CBN payment data localization mandates triggers severe financial friction and soaring rack costs in Lagos data centers as fintechs scramble to complete migration.",
-    "last_updated": "2026-12-30"
+    "summary": "Enforcement of CBN payment data localization and GSI loan recovery mandates drives heavy compliance engineering and capital restructuring across fintechs, neobanks, and payment gateways.",
+    "last_updated": "2026-12-31"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Pre-election political friction boils over into urban and communal spaces, highlighted by local disputes over land tenure, traditional authority, and civic association rights.",
-    "last_updated": "2026-12-30"
+    "summary": "Pre-election political friction boils over into urban campaign rallies and communal spaces, highlighted by violent clashes, political thuggery, and disputes over civic association rights.",
+    "last_updated": "2026-12-31"
   },
   {
     "name": "State Police Constitutional Reform (Nigeria)",
     "status": "escalating",
-    "summary": "Traditional leaders and regional stakeholders reinforce legislative momentum for decentralized state policing to effectively combat predatory rural banditry and community clashes.",
-    "last_updated": "2026-12-30"
+    "summary": "Traditional leaders and regional stakeholders reinforce legislative momentum for decentralized state policing to effectively combat predatory rural banditry and community clashes across vulnerable agrarian corridors.",
+    "last_updated": "2026-12-31"
   },
   {
     "name": "Sub-National Fiscal Sustainability and Budget Execution (Nigeria)",
     "status": "escalating",
-    "summary": "State governors swiftly sign massive 2027 appropriation bills\u2014such as Jigawa's N936.4bn and Ondo's N989.49bn\u2014balancing capital expenditure allocations against mounting security demands.",
-    "last_updated": "2026-12-30"
+    "summary": "State governors swiftly sign massive 2027 appropriation bills\u2014such as Ondo's N989.49bn and Jigawa's N936.4bn\u2014balancing capital expenditure allocations against mounting security demands and infrastructure drives.",
+    "last_updated": "2026-12-31"
   }
 ]
