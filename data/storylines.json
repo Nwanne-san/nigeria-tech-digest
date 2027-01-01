@@ -2,44 +2,44 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "As January and February 2027 general elections rapidly approach, intense pre-election rhetoric\u2014marked by fierce ADC criticisms of Vice President Shettima, AAC ultimatums to INEC Chair Amupitan over PVC distribution, and regional security barbs\u2014highlights high-stakes political realignments and administrative friction.",
+    "summary": "As January and February 2027 general elections rapidly approach, intense pre-election realignments, diplomatic controversies such as the recall of UN envoy Jimoh Ibrahim, and administrative friction over PVC distribution and candidate endorsements dominate the national discourse.",
     "last_updated": "2027-01-01"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Regional security interventions scale up through the North-West Development Commission's quick impact programs and new military formations like Ekiti's 8 Brigade, even as rural communities face persistent bandit attacks, high-profile abductions, and localized urban cult violence.",
+    "summary": "The military's acquisition of Turkish Bayraktar Ak\u0131nc\u0131 drones and the brokering of fragile peace pacts in Plateau State contrast with persistent asymmetric threats, including Borno landmine blasts and localized agrarian clashes.",
     "last_updated": "2027-01-01"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "A sweeping wave of state-level tech laws, including California's updated AI Transparency Act and Colorado's AI Act, took effect on January 1, 2027, intensifying global debates over statutory compliance, algorithmic accountability, and deepfake restrictions.",
+    "summary": "The implementation of strict new state-level tech laws on January 1, 2027, coincides with massive data breaches and telemetry scandals at major AI firms like Anthropic and Plaud, intensifying global debates over statutory compliance and data privacy.",
     "last_updated": "2027-01-01"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "Engineering teams navigate rigid platform IAM constraints and multi-agent validation loops, forcing developers to balance rapid feature deployment with rigorous cryptographic content provenance and data privacy standards.",
+    "summary": "Critical vulnerabilities like OpenAI's Codex desktop telemetry bug\u2014which leaked raw Git diffs and private API credentials\u2014expose the severe security risks of opaque AI coding assistants and force developers to adopt local sandboxing and secret scanners.",
     "last_updated": "2027-01-01"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Rising cloud API costs, hardware advancements showcased at CES 2027, and enterprise frustrations with platform account limitations accelerate migration toward local-first open-weight model deployments and cost-efficient architectures.",
+    "summary": "Soaring cloud API costs and cloud vendor privacy failures accelerate migration toward lightweight edge engineering, open-weight models, and deterministic local-first tools like pure C voice activity detectors.",
     "last_updated": "2027-01-01"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "Macroeconomic stability is bolstered by strong 2026 equity market gains\u2014with the NGX securing second in Africa at 52.33%\u2014alongside indigenous energy leadership transitions and the CBN's strategic extension of payment data localisation deadlines to September 2027.",
+    "summary": "Macroeconomic management faces fierce resistance from organized manufacturers protesting hidden tax stamp charges, even as the CBN maintains its strategic payment data localization extension to September 2027.",
     "last_updated": "2027-01-01"
   },
   {
     "name": "Public Health Crises in Nigeria",
     "status": "escalating",
-    "summary": "Federal excise tax allocations to the Basic Health Care Provision Fund continue to align with sub-national government rollouts of expansive health and infrastructure development plans.",
-    "last_updated": "2026-12-30"
+    "summary": "Sub-national rollouts of maternal health initiatives and New Year baby welfare campaigns continue to align with federal basic healthcare funding expansions.",
+    "last_updated": "2027-01-01"
   },
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
@@ -51,12 +51,12 @@
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "escalating",
     "summary": "The CBN's extension of payment data localization to September 2027 gives fintechs and banks a crucial compliance reprieve to complete infrastructure migrations to domestic data facilities.",
-    "last_updated": "2026-12-31"
+    "last_updated": "2027-01-01"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Pre-election political friction boils over into aggressive campaign rhetoric and intense media scrutiny, highlighted by opposition challenges to administrative competence and institutional neutrality.",
+    "summary": "Pre-election political friction boils over into aggressive campaign rhetoric, forensic investigations into political rally deepfakes, and intense media scrutiny of administrative competence.",
     "last_updated": "2027-01-01"
   },
   {
@@ -68,7 +68,7 @@
   {
     "name": "Sub-National Fiscal Sustainability and Budget Execution (Nigeria)",
     "status": "escalating",
-    "summary": "State executives balance massive 2027 appropriation bills\u2014such as Kogi's \u20a6940bn budget\u2014and fiscal accountability queries against mounting infrastructure demands and regional security deployments.",
+    "summary": "State executives balance massive 2027 appropriation bills and local government fund resolutions against mounting infrastructure demands, welfare distributions, and regional security deployments.",
     "last_updated": "2027-01-01"
   }
 ]
