@@ -2,38 +2,38 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "As January and February 2027 general elections rapidly approach, the immediate recall of UN envoy Jimoh Ibrahim over unauthorized foreign policy statements and intense debate over reform outcomes highlight high-stakes political realignments and administrative control.",
-    "last_updated": "2026-12-31"
+    "summary": "As January and February 2027 general elections rapidly approach, intense pre-election rhetoric\u2014marked by fierce ADC criticisms of Vice President Shettima, AAC ultimatums to INEC Chair Amupitan over PVC distribution, and regional security barbs\u2014highlights high-stakes political realignments and administrative friction.",
+    "last_updated": "2027-01-01"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "Military operations scale up across volatile agrarian corridors, marked by Governor Bago facilitating 1,000 troops to Niger State, fresh strategies to rescue 36 abducted Borno students, and precision raids on Benue bandit camps.",
-    "last_updated": "2026-12-31"
+    "summary": "Regional security interventions scale up through the North-West Development Commission's quick impact programs and new military formations like Ekiti's 8 Brigade, even as rural communities face persistent bandit attacks, high-profile abductions, and localized urban cult violence.",
+    "last_updated": "2027-01-01"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "Major AI labs appoint independent outside safety auditors to meet White House Accord deadlines, while global debates intensify over industry self-regulation versus mandatory statutory oversight.",
-    "last_updated": "2026-12-31"
+    "summary": "A sweeping wave of state-level tech laws, including California's updated AI Transparency Act and Colorado's AI Act, took effect on January 1, 2027, intensifying global debates over statutory compliance, algorithmic accountability, and deepfake restrictions.",
+    "last_updated": "2027-01-01"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "Engineering teams widely adopt multi-agent validation loops and automated performance-tuning frameworks, forcing engineers to manage high volumes of automated pull requests and zero-trust CI/CD safety checks.",
-    "last_updated": "2026-12-31"
+    "summary": "Engineering teams navigate rigid platform IAM constraints and multi-agent validation loops, forcing developers to balance rapid feature deployment with rigorous cryptographic content provenance and data privacy standards.",
+    "last_updated": "2027-01-01"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "The wake of the 'AI Graveyard' liquidations and sudden API price hikes\u2014such as Google doubling Gemini Flash costs\u2014accelerates enterprise migration toward local-first open-weight model deployments and cost-efficient architectures.",
-    "last_updated": "2026-12-31"
+    "summary": "Rising cloud API costs, hardware advancements showcased at CES 2027, and enterprise frustrations with platform account limitations accelerate migration toward local-first open-weight model deployments and cost-efficient architectures.",
+    "last_updated": "2027-01-01"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "Macroeconomic management balances the N69.38 trillion 2027 budget framework and soaring debt service allocations against the CBN's strategic extension of payment data localisation deadlines to September 2027.",
-    "last_updated": "2026-12-31"
+    "summary": "Macroeconomic stability is bolstered by strong 2026 equity market gains\u2014with the NGX securing second in Africa at 52.33%\u2014alongside indigenous energy leadership transitions and the CBN's strategic extension of payment data localisation deadlines to September 2027.",
+    "last_updated": "2027-01-01"
   },
   {
     "name": "Public Health Crises in Nigeria",
@@ -44,8 +44,8 @@
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "developing",
-    "summary": "Engineers increasingly adopt local open-weight model deployment, automated workflow tools, and Generative Engine Optimisation (GEO) strategies to bypass rising cloud API costs and stringent regulatory mandates.",
-    "last_updated": "2026-12-31"
+    "summary": "Engineers increasingly adopt local open-weight model deployment, automated workflow tools, and cryptographic media provenance strategies to bypass rising cloud costs and stringent international compliance mandates.",
+    "last_updated": "2027-01-01"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
@@ -56,19 +56,19 @@
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Pre-election political friction boils over into urban campaign rallies and public discourse, highlighted by diplomatic sanctions over foreign policy statements and intense media scrutiny of governance.",
-    "last_updated": "2026-12-31"
+    "summary": "Pre-election political friction boils over into aggressive campaign rhetoric and intense media scrutiny, highlighted by opposition challenges to administrative competence and institutional neutrality.",
+    "last_updated": "2027-01-01"
   },
   {
     "name": "State Police Constitutional Reform (Nigeria)",
     "status": "escalating",
-    "summary": "Legislative momentum for decentralized state policing and security interventions continues to reinforce executive efforts to combat predatory rural banditry and community clashes across vulnerable agrarian corridors.",
-    "last_updated": "2026-12-31"
+    "summary": "Legislative momentum for decentralized state policing and security interventions continues to reinforce sub-national executive efforts to combat predatory rural banditry and community clashes across vulnerable corridors.",
+    "last_updated": "2027-01-01"
   },
   {
     "name": "Sub-National Fiscal Sustainability and Budget Execution (Nigeria)",
     "status": "escalating",
-    "summary": "State executives balance massive 2027 appropriation bills against mounting infrastructure demands and security deployments, while Kaduna establishes review panels to redress traditional institution grievances.",
-    "last_updated": "2026-12-31"
+    "summary": "State executives balance massive 2027 appropriation bills\u2014such as Kogi's \u20a6940bn budget\u2014and fiscal accountability queries against mounting infrastructure demands and regional security deployments.",
+    "last_updated": "2027-01-01"
   }
 ]
