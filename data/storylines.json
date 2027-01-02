@@ -2,73 +2,73 @@
   {
     "name": "Political Integrity and Electoral Processes (Nigeria)",
     "status": "escalating",
-    "summary": "As January and February 2027 general elections rapidly approach, intense pre-election realignments, diplomatic controversies such as the recall of UN envoy Jimoh Ibrahim, and administrative friction over PVC distribution and candidate endorsements dominate the national discourse.",
-    "last_updated": "2027-01-01"
+    "summary": "As the January 16 general elections rapidly approach, intense pre-election realignments, INEC's extended PVC collection deadline, and severe factional legal battles over candidate lists dominate the national discourse.",
+    "last_updated": "2027-01-02"
   },
   {
     "name": "Security Operations and Insecurity Challenges (Nigeria)",
     "status": "escalating",
-    "summary": "The military's acquisition of Turkish Bayraktar Ak\u0131nc\u0131 drones and the brokering of fragile peace pacts in Plateau State contrast with persistent asymmetric threats, including Borno landmine blasts and localized agrarian clashes.",
-    "last_updated": "2027-01-01"
+    "summary": "Persistent rural banditry, mass displacements across multiple states, and Shura Council demands for tenant vetting highlight ongoing security vulnerabilities despite military and sub-national interventions.",
+    "last_updated": "2027-01-02"
   },
   {
     "name": "AI Governance and Regulation Gap",
     "status": "escalating",
-    "summary": "The implementation of strict new state-level tech laws on January 1, 2027, coincides with massive data breaches and telemetry scandals at major AI firms like Anthropic and Plaud, intensifying global debates over statutory compliance and data privacy.",
-    "last_updated": "2027-01-01"
+    "summary": "China's proposed statutory powers to forcibly shut down dangerous AI models intensify global debates over state-level technological control, compliance frameworks, and data sovereignty.",
+    "last_updated": "2027-01-02"
   },
   {
     "name": "Adversarial AI Evolution and Cybersecurity",
     "status": "escalating",
-    "summary": "Critical vulnerabilities like OpenAI's Codex desktop telemetry bug\u2014which leaked raw Git diffs and private API credentials\u2014expose the severe security risks of opaque AI coding assistants and force developers to adopt local sandboxing and secret scanners.",
-    "last_updated": "2027-01-01"
+    "summary": "The rise of agentic coding environments and autonomous LLM workflows forces academia and industry to confront severe security risks, silent logic bugs, and the urgent need for deterministic code verification.",
+    "last_updated": "2027-01-02"
   },
   {
     "name": "AI Model Competition and Enterprise Adoption",
     "status": "escalating",
-    "summary": "Soaring cloud API costs and cloud vendor privacy failures accelerate migration toward lightweight edge engineering, open-weight models, and deterministic local-first tools like pure C voice activity detectors.",
-    "last_updated": "2027-01-01"
+    "summary": "Rising cloud API costs and stringent global regulatory fragmentation accelerate the architectural shift toward modular LLM backends, edge engineering, and geo-fenced model deployments.",
+    "last_updated": "2027-01-02"
   },
   {
     "name": "CBN Policy and Economic Management",
     "status": "escalating",
-    "summary": "Macroeconomic management faces fierce resistance from organized manufacturers protesting hidden tax stamp charges, even as the CBN maintains its strategic payment data localization extension to September 2027.",
-    "last_updated": "2027-01-01"
+    "summary": "Middle East geopolitical shocks pushing crude past $90 test Nigeria's 2027 macroeconomic budget assumptions, while the CBN projects transformative domestic refining operations.",
+    "last_updated": "2027-01-02"
   },
   {
     "name": "Public Health Crises in Nigeria",
     "status": "escalating",
-    "summary": "Sub-national rollouts of maternal health initiatives and New Year baby welfare campaigns continue to align with federal basic healthcare funding expansions.",
-    "last_updated": "2027-01-01"
+    "summary": "Sub-national humanitarian interventions, such as Yobe State's prison healthcare donations, continue to address systemic sanitation and basic medical deficits across correctional facilities.",
+    "last_updated": "2027-01-02"
   },
   {
     "name": "Nigeria's Digital Skills and AI Workforce Development",
     "status": "developing",
-    "summary": "Engineers increasingly adopt local open-weight model deployment, automated workflow tools, and cryptographic media provenance strategies to bypass rising cloud costs and stringent international compliance mandates.",
-    "last_updated": "2027-01-01"
+    "summary": "Engineers and educators confront the existential pedagogical shift toward systems-level debugging and algorithmic resilience amid the proliferation of automated coding tools.",
+    "last_updated": "2027-01-02"
   },
   {
     "name": "Fintech Diversification and Business Infrastructure",
     "status": "escalating",
-    "summary": "The CBN's extension of payment data localization to September 2027 gives fintechs and banks a crucial compliance reprieve to complete infrastructure migrations to domestic data facilities.",
-    "last_updated": "2027-01-01"
+    "summary": "Domestic fintechs and energy corporations navigate complex infrastructure migrations and feedstock agreements as industrial import-substitution targets ramp up in 2027.",
+    "last_updated": "2027-01-02"
   },
   {
     "name": "Civic Freedoms and Press Accountability (Nigeria)",
     "status": "escalating",
-    "summary": "Pre-election political friction boils over into aggressive campaign rhetoric, forensic investigations into political rally deepfakes, and intense media scrutiny of administrative competence.",
-    "last_updated": "2027-01-01"
+    "summary": "President Tinubu's swift recall of UN envoy Jimoh Ibrahim following Washington's diplomatic protest highlights acute executive sensitivity to international relations and foreign policy alignment.",
+    "last_updated": "2027-01-02"
   },
   {
     "name": "State Police Constitutional Reform (Nigeria)",
     "status": "escalating",
-    "summary": "Legislative momentum for decentralized state policing and security interventions continues to reinforce sub-national executive efforts to combat predatory rural banditry and community clashes across vulnerable corridors.",
-    "last_updated": "2027-01-01"
+    "summary": "Sub-national security initiatives, including traditional surveillance architectures and proposed tenant screening mandates in Zamfara, complement legislative pushes for decentralized policing.",
+    "last_updated": "2027-01-02"
   },
   {
     "name": "Sub-National Fiscal Sustainability and Budget Execution (Nigeria)",
     "status": "escalating",
-    "summary": "State executives balance massive 2027 appropriation bills and local government fund resolutions against mounting infrastructure demands, welfare distributions, and regional security deployments.",
-    "last_updated": "2027-01-01"
+    "summary": "State executives balance ambitious 2027 appropriation bills and civil service digital reform mandates against mounting regional security deployments and infrastructure demands.",
+    "last_updated": "2027-01-02"
   }
 ]
